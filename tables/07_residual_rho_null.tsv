@@ -1,0 +1,13 @@
+split	seed_pair	n_folds	same_arch_rho_mean	same_arch_rho_std	cross_arch_rho_observed	delta_same_minus_cross	verdict
+random_5fold	seed42-seed7	—	—	—	+0.9500	—	NO DATA (seed42 random_5fold preds.npz not on disk)
+random_5fold	seed42-seed123	—	—	—	+0.9500	—	NO DATA (same)
+random_5fold	seed7-seed123	5	+0.9700	0.0084	+0.9500	+0.0200	WEAK (Δ < +0.03)
+random_5fold	overall	5	+0.9700	0.0084	+0.9500	+0.0200	WEAK
+histology_blind	seed42-seed7	38	+0.9731	0.0110	+0.9390	+0.0341	PASS
+histology_blind	seed42-seed123	38	+0.9745	0.0095	+0.9390	+0.0355	PASS
+histology_blind	seed7-seed123	38	+0.9733	0.0120	+0.9390	+0.0343	PASS
+histology_blind	overall	114	+0.9736	0.0109	+0.9390	+0.0346	PASS (Δ > +0.03)
+site_blind	seed42-seed7	13	+0.9757	0.0159	+0.9490	+0.0267	WEAK
+site_blind	seed42-seed123	13	+0.9754	0.0103	+0.9490	+0.0264	WEAK
+site_blind	seed7-seed123	13	+0.9682	0.0188	+0.9490	+0.0192	WEAK
+site_blind	overall	39	+0.9731	0.0158	+0.9490	+0.0241	WEAK

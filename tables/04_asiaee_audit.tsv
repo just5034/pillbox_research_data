@@ -1,0 +1,23 @@
+file	line	asiaee_mode	call_type	code_snippet	disposition
+probe_cpgpt_representations.py	61	N/A	fit_transform	y = le.fit_transform(y)	LabelEncoder.fit_transform on tissue/histology labels — supervised probe target encoding
+probe_cpgpt_representations.py	82	M1-M6 clean	StandardScaler	scaler = StandardScaler()	Per-fold StandardScaler on X[tr] inside StratifiedKFold
+probe_cpgpt_representations.py	86	M1-M6 clean	fit	clf.fit(X_tr, y[tr])	Per-fold supervised classifier fit on X[tr]
+probe_cpgpt_representations.py	115	M1-M6 clean	StandardScaler	scaler = StandardScaler()	Per-fold StandardScaler on X[tr]
+probe_cpgpt_representations.py	119	M1-M6 clean	fit	clf.fit(X_tr, y[tr])	Per-fold supervised classifier fit on X[tr]
+run_hard_splits.py	113	M2	fit	nn_model.fit(expr_np)	NearestNeighbors.fit on expr_by_wide (all 987 cells) for sim_aug — test cells in the kNN graph
+run_transcdr_benchmark.py	154	M1-M6 clean	RobustScaler	scaler = RobustScaler()	RobustScaler fit on cell_emb[tr] only
+run_xgb_hard_splits.py	113	M1-M6 clean	RobustScaler	scaler = RobustScaler()	RobustScaler fit on X_tr only (train slice), then transform val/test
+run_xgb_hard_splits.py	123	M1-M6 clean	fit	model.fit(X_tr, y_tr)	HistGradientBoostingRegressor fit on (X_tr, y_tr) — supervised model on train
+run_xgb_mutation_ablation.py	54	M1-M6 clean	RobustScaler	scaler = RobustScaler()	RobustScaler fit on X_tr only
+run_xgb_mutation_ablation.py	62	M1-M6 clean	fit	model.fit(X_tr, y_tr)	HistGradientBoostingRegressor fit on train
+train_gnn.py	200	M2	fit	nn_model.fit(expr_np)	NearestNeighbors.fit on expr_by_wide (all 987 cells) for sim_aug — test cells in the kNN graph
+scripts/dump_arch_i_predictions.py	92	M2	fit	nn_model.fit(expr_np)	NearestNeighbors.fit on full expr — only used for inference re-loading, but matches the trained-time graph (which was leaky)
+scripts/encode_drugs.py	553	N/A	fit_transform	coords = tsne.fit_transform(arr_ecfp)	TSNE.fit_transform — visualization only
+scripts/encode_drugs_clamp.py	249	N/A	fit_transform	coords = tsne.fit_transform(embeddings)	TSNE.fit_transform — visualization only
+scripts/encode_drugs_clamp.py	277	N/A	PCA	pca = PCA(n_components=2, random_state=RANDOM_STATE)	PCA.fit_transform on ECFP for 2-D viz only
+scripts/encode_drugs_clamp.py	285	N/A	PCA	clamp_2d = PCA(n_components=2, random_state=RANDOM_STATE).fit_transform(embeddings)	PCA.fit_transform on CLAMP for 2-D viz only
+scripts/encode_gene_expr.py	173	M2	StandardScaler	scaler = StandardScaler()	StandardScaler.fit_transform on full expression matrix (all 987 cells)
+scripts/encode_gene_expr.py	177	M2	fit_transform	embeddings = pca.fit_transform(scaled)	PCA.fit_transform on full standardized expression matrix
+scripts/encode_gene_expr.py	363	M2	StandardScaler	scaler_full = StandardScaler()	StandardScaler.fit_transform on full expression matrix (RMT eigenvalue analysis path)
+scripts/encode_methylation_cpgpt.py	376	N/A	PCA	pca = PCA(n_components=2, random_state=RANDOM_STATE)	PCA.fit_transform for 2-D embedding visualization only
+src/visualization/plot_gse270494.py	311	N/A	StandardScaler	scaler = StandardScaler()	StandardScaler for visualization only

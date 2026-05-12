@@ -1,0 +1,8 @@
+method	year	citation	leakage_aware	new_method	fm_stack	methylation_fm	drug_fm	multi_omics	hard_splits	multi_seed	notes
+Velodrome	2022	Sharifi-Noghabi 2022 Bioinformatics	yes	yes	no	no	no	no (expression only)	domain adaptation	no	scaler fit on train + unlabeled source only; val-driven early stopping
+UNO	2024 (IMPROVE)	Partin 2025 IMPROVE	yes	no (re-evaluation harness)	no	no	no	partial	random 10-fold	implicit	fold-specific transform; EarlyStopping on val_loss; no LTO/LDO/LCO native
+DeepResponse	2023	—	yes	yes	no	no	no	unclear	yes (cell-stratified + drug-stratified)	no	explicit cell-stratified and drug-stratified split strategies
+ScreenDL	2024	Sederman 2024 bioRxiv 10.1101/2024.12.12.628190	yes	yes	no	no	no	no (expression only, 4364 hallmark genes)	LCO only	no	Morgan FP r=3 for drugs; trained from scratch
+DrVAE	2019	—	yes	yes	no	no	no	no	yes (grouped/stratified)	no	pre-FM era; VAE-based
+MMDRP	2024	Taj & Stein 2024 Bioinform Adv vbae010	yes	yes	no	no	no	yes (8 modalities)	yes (LCO + LDO + LTO)	no	closest comparable: AttentiveFP GNN architecture (not pretrained FM); no methylation
+pillbox (this work)	2026	—	yes	yes	yes (CpGPT + CLAMP)	yes (CpGPT)	yes (CLAMP)	yes (methylation + expression + drug)	yes (LTO histology-blind + LSO site-blind)	yes (seeds 42 / 7 / 123)	occupies the otherwise-empty cell on the Asiaee 2026 leakage-clean roster

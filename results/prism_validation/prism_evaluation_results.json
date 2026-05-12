@@ -1,0 +1,915 @@
+{
+  "checkpoint": "results/arch_i_combined/random_5fold_fold_0_best.pt",
+  "global_metrics": {
+    "r2": -0.0226,
+    "rmse": 6.4195,
+    "pcc": 0.2253,
+    "scc": 0.6271,
+    "n": 39682
+  },
+  "gdsc_prism_consistency": {
+    "r2": -0.0323,
+    "rmse": 6.8045,
+    "pcc": 0.2072,
+    "scc": 0.6345,
+    "n": 26714
+  },
+  "per_drug_metrics": [
+    {
+      "drug": "Bexarotene",
+      "n": 22,
+      "pcc": 0.4671
+    },
+    {
+      "drug": "Topotecan",
+      "n": 315,
+      "pcc": 0.3041
+    },
+    {
+      "drug": "Venetoclax",
+      "n": 66,
+      "pcc": 0.2927
+    },
+    {
+      "drug": "Quizartinib",
+      "n": 133,
+      "pcc": 0.2632
+    },
+    {
+      "drug": "AZD4547",
+      "n": 35,
+      "pcc": 0.2561
+    },
+    {
+      "drug": "SN-38",
+      "n": 221,
+      "pcc": 0.2523
+    },
+    {
+      "drug": "AZD8931",
+      "n": 215,
+      "pcc": 0.2416
+    },
+    {
+      "drug": "CUDC-101",
+      "n": 112,
+      "pcc": 0.232
+    },
+    {
+      "drug": "Lestaurtinib",
+      "n": 276,
+      "pcc": 0.2293
+    },
+    {
+      "drug": "PHA-793887",
+      "n": 287,
+      "pcc": 0.2062
+    },
+    {
+      "drug": "Paclitaxel",
+      "n": 324,
+      "pcc": 0.2041
+    },
+    {
+      "drug": "Docetaxel",
+      "n": 322,
+      "pcc": 0.1861
+    },
+    {
+      "drug": "Vinblastine",
+      "n": 300,
+      "pcc": 0.176
+    },
+    {
+      "drug": "Dabrafenib",
+      "n": 153,
+      "pcc": 0.1748
+    },
+    {
+      "drug": "Axitinib",
+      "n": 169,
+      "pcc": 0.1717
+    },
+    {
+      "drug": "Vinorelbine",
+      "n": 308,
+      "pcc": 0.1699
+    },
+    {
+      "drug": "Imatinib",
+      "n": 238,
+      "pcc": 0.1652
+    },
+    {
+      "drug": "ABT737",
+      "n": 112,
+      "pcc": 0.1629
+    },
+    {
+      "drug": "Belinostat",
+      "n": 316,
+      "pcc": 0.1621
+    },
+    {
+      "drug": "Voxtalisib",
+      "n": 199,
+      "pcc": 0.1581
+    },
+    {
+      "drug": "AT-7519",
+      "n": 307,
+      "pcc": 0.1577
+    },
+    {
+      "drug": "GW843682X",
+      "n": 307,
+      "pcc": 0.1561
+    },
+    {
+      "drug": "Bortezomib",
+      "n": 328,
+      "pcc": 0.1547
+    },
+    {
+      "drug": "OSI-930",
+      "n": 204,
+      "pcc": 0.1462
+    },
+    {
+      "drug": "Bromosporine",
+      "n": 127,
+      "pcc": 0.1441
+    },
+    {
+      "drug": "Oxaliplatin",
+      "n": 241,
+      "pcc": 0.143
+    },
+    {
+      "drug": "GSK1070916",
+      "n": 275,
+      "pcc": 0.1419
+    },
+    {
+      "drug": "Tamoxifen",
+      "n": 10,
+      "pcc": 0.1408
+    },
+    {
+      "drug": "AZD5438",
+      "n": 307,
+      "pcc": 0.1396
+    },
+    {
+      "drug": "Olaparib",
+      "n": 100,
+      "pcc": 0.1379
+    },
+    {
+      "drug": "AR-42",
+      "n": 316,
+      "pcc": 0.1369
+    },
+    {
+      "drug": "Ispinesib Mesylate",
+      "n": 319,
+      "pcc": 0.1365
+    },
+    {
+      "drug": "Midostaurin",
+      "n": 314,
+      "pcc": 0.1362
+    },
+    {
+      "drug": "Trichostatin A",
+      "n": 309,
+      "pcc": 0.1346
+    },
+    {
+      "drug": "Y-39983",
+      "n": 110,
+      "pcc": 0.1344
+    },
+    {
+      "drug": "BI-2536",
+      "n": 286,
+      "pcc": 0.1336
+    },
+    {
+      "drug": "Refametinib",
+      "n": 226,
+      "pcc": 0.1305
+    },
+    {
+      "drug": "PLX-4720",
+      "n": 281,
+      "pcc": 0.1238
+    },
+    {
+      "drug": "Pelitinib",
+      "n": 327,
+      "pcc": 0.122
+    },
+    {
+      "drug": "Doxorubicin",
+      "n": 319,
+      "pcc": 0.1189
+    },
+    {
+      "drug": "Talazoparib",
+      "n": 312,
+      "pcc": 0.1181
+    },
+    {
+      "drug": "Irinotecan",
+      "n": 280,
+      "pcc": 0.1174
+    },
+    {
+      "drug": "TPCA-1",
+      "n": 285,
+      "pcc": 0.1165
+    },
+    {
+      "drug": "Foretinib",
+      "n": 314,
+      "pcc": 0.1156
+    },
+    {
+      "drug": "BX-912",
+      "n": 307,
+      "pcc": 0.1126
+    },
+    {
+      "drug": "Dasatinib",
+      "n": 271,
+      "pcc": 0.1098
+    },
+    {
+      "drug": "Alpelisib",
+      "n": 158,
+      "pcc": 0.1084
+    },
+    {
+      "drug": "Dinaciclib",
+      "n": 331,
+      "pcc": 0.1081
+    },
+    {
+      "drug": "Epothilone B",
+      "n": 313,
+      "pcc": 0.1069
+    },
+    {
+      "drug": "PI-103",
+      "n": 266,
+      "pcc": 0.1065
+    },
+    {
+      "drug": "MG-132",
+      "n": 318,
+      "pcc": 0.1056
+    },
+    {
+      "drug": "EPZ5676",
+      "n": 140,
+      "pcc": 0.1054
+    },
+    {
+      "drug": "SNX-2112",
+      "n": 323,
+      "pcc": 0.1029
+    },
+    {
+      "drug": "Tozasertib",
+      "n": 281,
+      "pcc": 0.1016
+    },
+    {
+      "drug": "PD173074",
+      "n": 116,
+      "pcc": 0.1013
+    },
+    {
+      "drug": "5-Fluorouracil",
+      "n": 195,
+      "pcc": 0.0974
+    },
+    {
+      "drug": "Crizotinib",
+      "n": 320,
+      "pcc": 0.0961
+    },
+    {
+      "drug": "Dacinostat",
+      "n": 322,
+      "pcc": 0.0946
+    },
+    {
+      "drug": "Trametinib",
+      "n": 271,
+      "pcc": 0.0946
+    },
+    {
+      "drug": "Fludarabine",
+      "n": 171,
+      "pcc": 0.093
+    },
+    {
+      "drug": "torin2",
+      "n": 318,
+      "pcc": 0.0916
+    },
+    {
+      "drug": "AZ628",
+      "n": 172,
+      "pcc": 0.0901
+    },
+    {
+      "drug": "AZ960",
+      "n": 274,
+      "pcc": 0.0894
+    },
+    {
+      "drug": "NSC319726",
+      "n": 303,
+      "pcc": 0.0894
+    },
+    {
+      "drug": "Mitomycin-C",
+      "n": 300,
+      "pcc": 0.0891
+    },
+    {
+      "drug": "Panobinostat",
+      "n": 324,
+      "pcc": 0.0861
+    },
+    {
+      "drug": "GSK429286A",
+      "n": 38,
+      "pcc": 0.0847
+    },
+    {
+      "drug": "GW441756",
+      "n": 19,
+      "pcc": 0.0825
+    },
+    {
+      "drug": "AZD5363",
+      "n": 213,
+      "pcc": 0.0781
+    },
+    {
+      "drug": "Selumetinib",
+      "n": 114,
+      "pcc": 0.0773
+    },
+    {
+      "drug": "Elesclomol",
+      "n": 322,
+      "pcc": 0.0748
+    },
+    {
+      "drug": "Alisertib",
+      "n": 279,
+      "pcc": 0.0721
+    },
+    {
+      "drug": "Teniposide",
+      "n": 319,
+      "pcc": 0.07
+    },
+    {
+      "drug": "Romidepsin",
+      "n": 319,
+      "pcc": 0.0676
+    },
+    {
+      "drug": "Etoposide",
+      "n": 264,
+      "pcc": 0.0671
+    },
+    {
+      "drug": "ZSTK474",
+      "n": 238,
+      "pcc": 0.0671
+    },
+    {
+      "drug": "GSK-J4",
+      "n": 300,
+      "pcc": 0.0646
+    },
+    {
+      "drug": "Niraparib",
+      "n": 177,
+      "pcc": 0.0645
+    },
+    {
+      "drug": "PHA-665752",
+      "n": 298,
+      "pcc": 0.0638
+    },
+    {
+      "drug": "Obatoclax Mesylate",
+      "n": 292,
+      "pcc": 0.0635
+    },
+    {
+      "drug": "Idelalisib",
+      "n": 5,
+      "pcc": 0.0587
+    },
+    {
+      "drug": "Sunitinib",
+      "n": 131,
+      "pcc": 0.0584
+    },
+    {
+      "drug": "Mitoxantrone",
+      "n": 291,
+      "pcc": 0.0572
+    },
+    {
+      "drug": "TW 37",
+      "n": 315,
+      "pcc": 0.0558
+    },
+    {
+      "drug": "Ponatinib",
+      "n": 324,
+      "pcc": 0.0549
+    },
+    {
+      "drug": "BMS-754807",
+      "n": 255,
+      "pcc": 0.0514
+    },
+    {
+      "drug": "VE-822",
+      "n": 326,
+      "pcc": 0.0476
+    },
+    {
+      "drug": "Temsirolimus",
+      "n": 257,
+      "pcc": 0.0448
+    },
+    {
+      "drug": "Gefitinib",
+      "n": 200,
+      "pcc": 0.0441
+    },
+    {
+      "drug": "SB505124",
+      "n": 202,
+      "pcc": 0.042
+    },
+    {
+      "drug": "Cediranib",
+      "n": 279,
+      "pcc": 0.0418
+    },
+    {
+      "drug": "OSI-027",
+      "n": 328,
+      "pcc": 0.0411
+    },
+    {
+      "drug": "Temozolomide",
+      "n": 12,
+      "pcc": 0.0372
+    },
+    {
+      "drug": "Epirubicin",
+      "n": 220,
+      "pcc": 0.0345
+    },
+    {
+      "drug": "Embelin",
+      "n": 143,
+      "pcc": 0.0336
+    },
+    {
+      "drug": "PD0325901",
+      "n": 245,
+      "pcc": 0.0317
+    },
+    {
+      "drug": "Camptothecin",
+      "n": 249,
+      "pcc": 0.031
+    },
+    {
+      "drug": "Methotrexate",
+      "n": 220,
+      "pcc": 0.031
+    },
+    {
+      "drug": "Tivozanib",
+      "n": 147,
+      "pcc": 0.0295
+    },
+    {
+      "drug": "Vismodegib",
+      "n": 43,
+      "pcc": 0.0289
+    },
+    {
+      "drug": "AZD8055",
+      "n": 306,
+      "pcc": 0.0256
+    },
+    {
+      "drug": "AZ20",
+      "n": 305,
+      "pcc": 0.0249
+    },
+    {
+      "drug": "Saracatinib",
+      "n": 300,
+      "pcc": 0.0239
+    },
+    {
+      "drug": "Gemcitabine",
+      "n": 264,
+      "pcc": 0.0232
+    },
+    {
+      "drug": "NVP-BHG712",
+      "n": 194,
+      "pcc": 0.0199
+    },
+    {
+      "drug": "Mycophenolic acid",
+      "n": 230,
+      "pcc": 0.0196
+    },
+    {
+      "drug": "Linifanib",
+      "n": 163,
+      "pcc": 0.0193
+    },
+    {
+      "drug": "OTX015",
+      "n": 160,
+      "pcc": 0.0184
+    },
+    {
+      "drug": "GSK650394",
+      "n": 209,
+      "pcc": 0.0175
+    },
+    {
+      "drug": "Cisplatin",
+      "n": 212,
+      "pcc": 0.0157
+    },
+    {
+      "drug": "YM201636",
+      "n": 231,
+      "pcc": 0.0156
+    },
+    {
+      "drug": "Ribociclib",
+      "n": 184,
+      "pcc": 0.0111
+    },
+    {
+      "drug": "Vorinostat",
+      "n": 311,
+      "pcc": 0.011
+    },
+    {
+      "drug": "MK-1775",
+      "n": 313,
+      "pcc": 0.0105
+    },
+    {
+      "drug": "Pevonedistat",
+      "n": 274,
+      "pcc": 0.0091
+    },
+    {
+      "drug": "GSK1904529A",
+      "n": 171,
+      "pcc": 0.0076
+    },
+    {
+      "drug": "Lapatinib",
+      "n": 252,
+      "pcc": 0.0074
+    },
+    {
+      "drug": "AST-1306",
+      "n": 164,
+      "pcc": 0.0056
+    },
+    {
+      "drug": "ZM447439",
+      "n": 247,
+      "pcc": 0.0048
+    },
+    {
+      "drug": "Cabozantinib",
+      "n": 153,
+      "pcc": 0.0047
+    },
+    {
+      "drug": "Erlotinib",
+      "n": 194,
+      "pcc": 0.0046
+    },
+    {
+      "drug": "CP724714",
+      "n": 255,
+      "pcc": 0.0044
+    },
+    {
+      "drug": "Lenalidomide",
+      "n": 249,
+      "pcc": 0.0038
+    },
+    {
+      "drug": "PRT062607",
+      "n": 309,
+      "pcc": 0.0037
+    },
+    {
+      "drug": "AZD7762",
+      "n": 323,
+      "pcc": 0.0026
+    },
+    {
+      "drug": "Alectinib",
+      "n": 262,
+      "pcc": -0.0012
+    },
+    {
+      "drug": "Tanespimycin",
+      "n": 324,
+      "pcc": -0.0018
+    },
+    {
+      "drug": "Buparlisib",
+      "n": 299,
+      "pcc": -0.0056
+    },
+    {
+      "drug": "Serdemetan",
+      "n": 191,
+      "pcc": -0.0057
+    },
+    {
+      "drug": "Fulvestrant",
+      "n": 9,
+      "pcc": -0.0065
+    },
+    {
+      "drug": "LCL161",
+      "n": 266,
+      "pcc": -0.0082
+    },
+    {
+      "drug": "NVP-TAE684",
+      "n": 299,
+      "pcc": -0.0126
+    },
+    {
+      "drug": "AZD6482",
+      "n": 317,
+      "pcc": -0.0145
+    },
+    {
+      "drug": "Tenovin-6",
+      "n": 284,
+      "pcc": -0.0152
+    },
+    {
+      "drug": "Entinostat",
+      "n": 296,
+      "pcc": -0.0162
+    },
+    {
+      "drug": "Bosutinib",
+      "n": 167,
+      "pcc": -0.017
+    },
+    {
+      "drug": "Tipifarnib",
+      "n": 271,
+      "pcc": -0.0173
+    },
+    {
+      "drug": "BIBR-1532",
+      "n": 253,
+      "pcc": -0.0175
+    },
+    {
+      "drug": "BMS-345541",
+      "n": 245,
+      "pcc": -0.0277
+    },
+    {
+      "drug": "MK-2206",
+      "n": 267,
+      "pcc": -0.029
+    },
+    {
+      "drug": "TWS119",
+      "n": 161,
+      "pcc": -0.0315
+    },
+    {
+      "drug": "AT7867",
+      "n": 19,
+      "pcc": -0.0318
+    },
+    {
+      "drug": "Pyrimethamine",
+      "n": 230,
+      "pcc": -0.0327
+    },
+    {
+      "drug": "ACY-1215",
+      "n": 205,
+      "pcc": -0.0338
+    },
+    {
+      "drug": "Dacarbazine",
+      "n": 131,
+      "pcc": -0.034
+    },
+    {
+      "drug": "CX-5461",
+      "n": 293,
+      "pcc": -0.0347
+    },
+    {
+      "drug": "JQ1",
+      "n": 133,
+      "pcc": -0.0354
+    },
+    {
+      "drug": "Parthenolide",
+      "n": 312,
+      "pcc": -0.0356
+    },
+    {
+      "drug": "Linsitinib",
+      "n": 224,
+      "pcc": -0.0392
+    },
+    {
+      "drug": "PAC-1",
+      "n": 139,
+      "pcc": -0.043
+    },
+    {
+      "drug": "Taselisib",
+      "n": 217,
+      "pcc": -0.0454
+    },
+    {
+      "drug": "PF-562271",
+      "n": 289,
+      "pcc": -0.0507
+    },
+    {
+      "drug": "Uprosertib",
+      "n": 311,
+      "pcc": -0.053
+    },
+    {
+      "drug": "Afatinib",
+      "n": 300,
+      "pcc": -0.0552
+    },
+    {
+      "drug": "BAM7",
+      "n": 124,
+      "pcc": -0.0565
+    },
+    {
+      "drug": "Ibrutinib",
+      "n": 114,
+      "pcc": -0.0581
+    },
+    {
+      "drug": "SB590885",
+      "n": 90,
+      "pcc": -0.0636
+    },
+    {
+      "drug": "Nilotinib",
+      "n": 227,
+      "pcc": -0.0651
+    },
+    {
+      "drug": "I-BET-762",
+      "n": 267,
+      "pcc": -0.066
+    },
+    {
+      "drug": "VX-702",
+      "n": 96,
+      "pcc": -0.0686
+    },
+    {
+      "drug": "Masitinib",
+      "n": 9,
+      "pcc": -0.0707
+    },
+    {
+      "drug": "AZD2014",
+      "n": 320,
+      "pcc": -0.0714
+    },
+    {
+      "drug": "Cyclophosphamide",
+      "n": 89,
+      "pcc": -0.0745
+    },
+    {
+      "drug": "WYE-125132",
+      "n": 297,
+      "pcc": -0.0813
+    },
+    {
+      "drug": "Palbociclib",
+      "n": 127,
+      "pcc": -0.0917
+    },
+    {
+      "drug": "P22077",
+      "n": 105,
+      "pcc": -0.0952
+    },
+    {
+      "drug": "VE821",
+      "n": 92,
+      "pcc": -0.0981
+    },
+    {
+      "drug": "Pilaralisib",
+      "n": 143,
+      "pcc": -0.1035
+    },
+    {
+      "drug": "Sorafenib",
+      "n": 187,
+      "pcc": -0.1043
+    },
+    {
+      "drug": "Osimertinib",
+      "n": 269,
+      "pcc": -0.1051
+    },
+    {
+      "drug": "Navitoclax",
+      "n": 282,
+      "pcc": -0.1069
+    },
+    {
+      "drug": "Pazopanib",
+      "n": 108,
+      "pcc": -0.1217
+    },
+    {
+      "drug": "PFI-1",
+      "n": 292,
+      "pcc": -0.1269
+    },
+    {
+      "drug": "AZD1480",
+      "n": 36,
+      "pcc": -0.1453
+    },
+    {
+      "drug": "I-BET-151",
+      "n": 61,
+      "pcc": -0.156
+    },
+    {
+      "drug": "CHIR-99021",
+      "n": 87,
+      "pcc": -0.2111
+    },
+    {
+      "drug": "Ruxolitinib",
+      "n": 16,
+      "pcc": -0.2203
+    },
+    {
+      "drug": "TAK-715",
+      "n": 20,
+      "pcc": -0.3387
+    },
+    {
+      "drug": "Motesanib",
+      "n": 26,
+      "pcc": -0.4406
+    }
+  ],
+  "n_eval_pairs": 39682
+}

@@ -1,0 +1,68 @@
+{
+  "args": {
+    "arch": "i",
+    "split": "site_blind",
+    "fold": "lung",
+    "drug_emb": "clamp",
+    "hidden_dim": 64,
+    "num_layers": 3,
+    "heads": 4,
+    "dropout": 0.3,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "batch_size": 2048,
+    "cells_per_batch": 2,
+    "accum_steps": 16,
+    "epochs": 200,
+    "patience": 30,
+    "device": "cuda",
+    "out_dir": "results/per_fold_pca_ablation/site_blind_seed42_lung",
+    "log_every": 5,
+    "cell_chunk": 4,
+    "seed": 42,
+    "no_pca_loadings": false,
+    "lr_schedule": "cosine",
+    "loss": "mse",
+    "infer_targets": false,
+    "expr_gate_edges": false,
+    "sim_k": 5,
+    "sim_alpha": 0.5,
+    "multitask_site": false,
+    "tissue_weight": 0.1,
+    "no_cpgpt_context": true,
+    "cross_attn_heads": 4,
+    "use_propagation": true,
+    "sparse_bio_channels": "none",
+    "sparse_bio_hidden": 64,
+    "sparse_bio_out": 32,
+    "use_silencing": false,
+    "use_inactivation": false
+  },
+  "n_params": 1094466,
+  "training": {
+    "epochs_trained": 125,
+    "best_val_loss": 1.4933,
+    "elapsed_s": 2295.0
+  },
+  "train_metrics": {
+    "r2": 0.7903,
+    "rmse": 1.2216,
+    "pcc": 0.8898,
+    "n_samples": 180882,
+    "loss": 1.4923
+  },
+  "val_metrics": {
+    "r2": 0.7799,
+    "rmse": 1.222,
+    "pcc": 0.8832,
+    "n_samples": 20453,
+    "loss": 1.4933
+  },
+  "test_metrics": {
+    "r2": 0.7595,
+    "rmse": 1.2556,
+    "pcc": 0.8735,
+    "n_samples": 44584,
+    "loss": 1.5766
+  }
+}

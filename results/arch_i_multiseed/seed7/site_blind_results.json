@@ -1,0 +1,105 @@
+{
+  "arch": "i",
+  "split": "site_blind",
+  "n_folds": 13,
+  "per_fold": {
+    "aero_digestive_tract": {
+      "r2": 0.7819,
+      "rmse": 1.2388,
+      "pcc": 0.889,
+      "n_samples": 19917,
+      "loss": 1.5346
+    },
+    "blood": {
+      "r2": 0.6938,
+      "rmse": 1.4645,
+      "pcc": 0.8344,
+      "n_samples": 44827,
+      "loss": 2.1446
+    },
+    "bone": {
+      "r2": 0.7472,
+      "rmse": 1.3594,
+      "pcc": 0.8666,
+      "n_samples": 9728,
+      "loss": 1.848
+    },
+    "breast": {
+      "r2": 0.7284,
+      "rmse": 1.3341,
+      "pcc": 0.8561,
+      "n_samples": 13206,
+      "loss": 1.7798
+    },
+    "digestive_system": {
+      "r2": 0.7386,
+      "rmse": 1.334,
+      "pcc": 0.8633,
+      "n_samples": 23213,
+      "loss": 1.7795
+    },
+    "kidney": {
+      "r2": 0.7628,
+      "rmse": 1.2563,
+      "pcc": 0.8764,
+      "n_samples": 8584,
+      "loss": 1.5783
+    },
+    "lung": {
+      "r2": 0.7595,
+      "rmse": 1.2556,
+      "pcc": 0.8718,
+      "n_samples": 44584,
+      "loss": 1.5766
+    },
+    "nervous_system": {
+      "r2": 0.779,
+      "rmse": 1.2187,
+      "pcc": 0.8838,
+      "n_samples": 23889,
+      "loss": 1.4852
+    },
+    "pancreas": {
+      "r2": 0.7862,
+      "rmse": 1.2154,
+      "pcc": 0.8881,
+      "n_samples": 7958,
+      "loss": 1.4772
+    },
+    "skin": {
+      "r2": 0.7584,
+      "rmse": 1.319,
+      "pcc": 0.8711,
+      "n_samples": 14677,
+      "loss": 1.7398
+    },
+    "soft_tissue": {
+      "r2": 0.7675,
+      "rmse": 1.3322,
+      "pcc": 0.8869,
+      "n_samples": 5475,
+      "loss": 1.7749
+    },
+    "thyroid": {
+      "r2": 0.7871,
+      "rmse": 1.2596,
+      "pcc": 0.8918,
+      "n_samples": 3800,
+      "loss": 1.5866
+    },
+    "urogenital_system": {
+      "r2": 0.7872,
+      "rmse": 1.2213,
+      "pcc": 0.8889,
+      "n_samples": 26061,
+      "loss": 1.4916
+    }
+  },
+  "summary": {
+    "mean_r2": 0.7598,
+    "std_r2": 0.0264,
+    "mean_rmse": 1.293,
+    "mean_pcc": 0.8745,
+    "pct_r2_positive": 100.0
+  }
+}

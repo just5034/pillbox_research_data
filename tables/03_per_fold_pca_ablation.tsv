@@ -1,0 +1,4 @@
+split	fold	per_fold_clean_test_r2	global_pca_baseline_test_r2	delta_r2	notes
+random_5fold	fold_0	0.7515	0.7491	+0.0024	global baseline = sparse-bio-mut seed 42 fold 0 (vanilla seed 42 random_5fold not run; sparse-bio-mut Δ vs vanilla -0.004 across seeds)
+histology_blind	large_intestine	0.7027	0.7039	-0.0012	largest hist-blind fold (n_test=11598)
+site_blind	lung	0.7595	0.7563	+0.0032	largest site-blind fold (n_test=44584)

@@ -1,0 +1,12 @@
+arch	year	description	random_r2	hist_blind_r2	site_blind_r2	notes
+phase 2 baselines (RF/XGB/Lasso/GAM)	2025-Q4	flat-feature regressors on raw 10K CpGs + 5K genes	0.05–0.10	-0.06	-0.02	memorize tissue-specific shortcuts; fail on hard splits; motivates the FM pivot (D-066 background)
+A: GAT on PPI gene-only	2026-Q1	multi-head GAT (4 heads), gene nodes only, no methylation graph	0.735	—	—	cell encoder detached from gradient path due to GPU memory; only drug encoder + head training (D-062)
+B: HGT with CpG nodes	2026-Q1	heterogeneous graph transformer; CpG → gene regulatory edges added	0.735	—	—	same detach-from-gradient issue; HGT parameters not actually trained (D-064)
+C, D	2026-Q2	interim drug-target gating variants	—	—	—	not paper-relevant; kept in src/models/ for reproducibility
+E: module pooling + drug targeting	2026-Q3	GAT + 20-module pooling + target-aware reweighting	0.747	0.760	0.758	site-blind PCC 0.874 first beat published TransCDR cold-cell PCC 0.864 (D-067)
+E v2 (sim_aug, infer_targets, multitask ablation)	2026-Q3	winners from arch E v2 ablation	—	—	—	D-069: sim_aug + infer_targets + multitask all positive; FiLM later subsumes infer_targets
+F: more capacity	2026-Q4	deeper / wider GAT	—	—	—	overfits with 880 cells; negative result kept as evidence for limited-data regime (D-074)
+G: edge masking + RWR propagation	2026-Q4	mutation-conditioned dynamic graph	—	—	—	edge masking hurts; RWR propagation +0.004; mutation topology not the bottleneck (D-076)
+H: cross-attention	2026-Q4	cross-attention drug-cell fusion	0.55	—	—	collapsed; aggressive aggregation kills signal (D-078)
+I: GAT + FiLM + module pooling + RWR (production)	2026-Q4	headline architecture; flags --arch i --sim_k 5 --sim_alpha 0.5 --use_propagation --no_cpgpt_context	0.7723	0.7655	0.7597	multi-seed mean (42/7/123); seed-std 0.0006 / 0.0006 / 0.0058 (D-082)
+I + XGB α-ensemble	2026-Q1	per-fold val carve-out fits scalar α minimizing val MSE	0.7796	0.7717	0.7629	α in [0.583, 0.609] hard splits; both models contribute (D-090, D-092)

@@ -1,0 +1,68 @@
+{
+  "args": {
+    "arch": "i",
+    "split": "random_5fold",
+    "fold": "fold_2",
+    "drug_emb": "clamp",
+    "hidden_dim": 64,
+    "num_layers": 3,
+    "heads": 4,
+    "dropout": 0.3,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "batch_size": 512,
+    "cells_per_batch": 2,
+    "accum_steps": 16,
+    "epochs": 200,
+    "patience": 30,
+    "device": "cuda",
+    "out_dir": "results/arch_i_sparse_bio_mutations/seed123",
+    "log_every": 5,
+    "cell_chunk": 4,
+    "seed": 123,
+    "no_pca_loadings": false,
+    "lr_schedule": "plateau",
+    "loss": "mse",
+    "infer_targets": false,
+    "expr_gate_edges": false,
+    "sim_k": 5,
+    "sim_alpha": 0.5,
+    "multitask_site": false,
+    "tissue_weight": 0.1,
+    "no_cpgpt_context": true,
+    "cross_attn_heads": 4,
+    "use_propagation": true,
+    "sparse_bio_channels": "mutations",
+    "sparse_bio_hidden": 64,
+    "sparse_bio_out": 32,
+    "use_silencing": false,
+    "use_inactivation": false
+  },
+  "n_params": 1101794,
+  "training": {
+    "epochs_trained": 77,
+    "best_val_loss": 1.5744,
+    "elapsed_s": 1412.7
+  },
+  "train_metrics": {
+    "r2": 0.786,
+    "rmse": 1.2275,
+    "pcc": 0.8866,
+    "n_samples": 176940,
+    "loss": 1.5068
+  },
+  "val_metrics": {
+    "r2": 0.7686,
+    "rmse": 1.2547,
+    "pcc": 0.8774,
+    "n_samples": 19719,
+    "loss": 1.5744
+  },
+  "test_metrics": {
+    "r2": 0.7697,
+    "rmse": 1.2703,
+    "pcc": 0.8775,
+    "n_samples": 49260,
+    "loss": 1.6137
+  }
+}

@@ -1,0 +1,501 @@
+{
+  "random_5fold": {
+    "per_fold": [
+      {
+        "fold": "fold_0",
+        "r2": 0.7071612700940006,
+        "rmse": 1.3911765183540818,
+        "pcc": 0.8414549123070914,
+        "n_test": 59520,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "fold_1",
+        "r2": 0.7271446119980665,
+        "rmse": 1.3564479978424753,
+        "pcc": 0.852811897943122,
+        "n_test": 59645,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "fold_2",
+        "r2": 0.7285545438787628,
+        "rmse": 1.3436738008327127,
+        "pcc": 0.853665904527254,
+        "n_test": 59077,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "fold_3",
+        "r2": 0.7316162048569197,
+        "rmse": 1.33785753874513,
+        "pcc": 0.8554067723726168,
+        "n_test": 58638,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "fold_4",
+        "r2": 0.7361985247186844,
+        "rmse": 1.3213871872161098,
+        "pcc": 0.8585741778515428,
+        "n_test": 58761,
+        "n_drugs_unseen_in_train": 0
+      }
+    ],
+    "across_folds_mean": {
+      "r2_mean": 0.7261350311092868,
+      "r2_std": 0.009981924383163457,
+      "pcc_mean": 0.8523827330003254,
+      "pcc_std": 0.005809075318670856,
+      "rmse_mean": 1.3501086085981018
+    },
+    "pair_pooled": {
+      "r2": 0.7261768145535015,
+      "pcc": 0.8521602156225256,
+      "rmse": 1.3504347389600728,
+      "n_pooled": 295641
+    }
+  },
+  "histology_blind": {
+    "per_fold": [
+      {
+        "fold": "B_cell_leukemia",
+        "r2": 0.6642954547127174,
+        "rmse": 1.5133451689626893,
+        "pcc": 0.8341312225400472,
+        "n_test": 3734,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "B_cell_lymphoma",
+        "r2": 0.6459030480279175,
+        "rmse": 1.5226848420970194,
+        "pcc": 0.839600850931772,
+        "n_test": 10113,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "Burkitt_lymphoma",
+        "r2": 0.6961025589607371,
+        "rmse": 1.3901452380973123,
+        "pcc": 0.8593631359831593,
+        "n_test": 4602,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "Hodgkin_lymphoma",
+        "r2": 0.7441260358387802,
+        "rmse": 1.2378636839000525,
+        "pcc": 0.8650606626136368,
+        "n_test": 2510,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "acute_myeloid_leukaemia",
+        "r2": 0.5939072034174196,
+        "rmse": 1.6650850832499549,
+        "pcc": 0.8223345368609257,
+        "n_test": 8465,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "bladder",
+        "r2": 0.7834756168867169,
+        "rmse": 1.1792610435384405,
+        "pcc": 0.8854222064812731,
+        "n_test": 5950,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "breast",
+        "r2": 0.6922627437983409,
+        "rmse": 1.3833474130042562,
+        "pcc": 0.8411202148431445,
+        "n_test": 15910,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "cervix",
+        "r2": 0.7613818533169453,
+        "rmse": 1.269103415302262,
+        "pcc": 0.87321624255615,
+        "n_test": 4393,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "chronic_myeloid_leukaemia",
+        "r2": 0.586108131186204,
+        "rmse": 1.73544972668907,
+        "pcc": 0.82301023782634,
+        "n_test": 3446,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "endometrium",
+        "r2": 0.767641824245922,
+        "rmse": 1.2488342222509599,
+        "pcc": 0.8770182199395199,
+        "n_test": 3667,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "ewings_sarcoma",
+        "r2": 0.7045083072227715,
+        "rmse": 1.4398070818335291,
+        "pcc": 0.8527294565996155,
+        "n_test": 6689,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "glioma",
+        "r2": 0.7970243799171637,
+        "rmse": 1.1380312226600358,
+        "pcc": 0.8944449591447043,
+        "n_test": 17223,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "haematopoietic_neoplasm other",
+        "r2": 0.5864664816994984,
+        "rmse": 1.714021457614234,
+        "pcc": 0.8294608604913911,
+        "n_test": 1704,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "head and neck",
+        "r2": 0.7653997133964898,
+        "rmse": 1.2673422477201957,
+        "pcc": 0.8760261153300847,
+        "n_test": 12629,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "kidney",
+        "r2": 0.7350802773205461,
+        "rmse": 1.2867878691823949,
+        "pcc": 0.8588857883199266,
+        "n_test": 10103,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "large_intestine",
+        "r2": 0.6452664164670506,
+        "rmse": 1.497410662869887,
+        "pcc": 0.8364884875155252,
+        "n_test": 13946,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "liver",
+        "r2": 0.752908737600493,
+        "rmse": 1.239964112201013,
+        "pcc": 0.8678579343291909,
+        "n_test": 5053,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "lung_NSCLC_adenocarcinoma",
+        "r2": 0.7130916677269024,
+        "rmse": 1.364207295399934,
+        "pcc": 0.8569543158235198,
+        "n_test": 20320,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "lung_NSCLC_large cell",
+        "r2": 0.7868819116114203,
+        "rmse": 1.156856474732048,
+        "pcc": 0.8887724889558708,
+        "n_test": 4376,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "lung_NSCLC_not specified",
+        "r2": 0.6731897675709044,
+        "rmse": 1.3837226254330637,
+        "pcc": 0.8420041034498107,
+        "n_test": 3500,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "lung_NSCLC_squamous_cell_carcinoma",
+        "r2": 0.766420013022786,
+        "rmse": 1.205686159973568,
+        "pcc": 0.8793697640560392,
+        "n_test": 4518,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "lung_small_cell_carcinoma",
+        "r2": 0.6905705484605068,
+        "rmse": 1.3650780448526243,
+        "pcc": 0.8474660358316981,
+        "n_test": 17565,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "lymphoblastic_T_cell_leukaemia",
+        "r2": 0.6158715840753417,
+        "rmse": 1.5795547920347692,
+        "pcc": 0.8528872263951974,
+        "n_test": 2812,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "lymphoblastic_leukemia",
+        "r2": 0.5549273612692528,
+        "rmse": 1.7492252634838183,
+        "pcc": 0.8543290788385466,
+        "n_test": 4285,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "lymphoid_neoplasm other",
+        "r2": 0.6624353542835372,
+        "rmse": 1.5011799736145757,
+        "pcc": 0.8231434198366749,
+        "n_test": 3549,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "melanoma",
+        "r2": 0.7404752171324036,
+        "rmse": 1.3313301411437635,
+        "pcc": 0.8607586701712091,
+        "n_test": 16665,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "mesothelioma",
+        "r2": 0.6875366893982581,
+        "rmse": 1.349717921619332,
+        "pcc": 0.8617811864363631,
+        "n_test": 1954,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "myeloma",
+        "r2": 0.7227084791573951,
+        "rmse": 1.3158600557086366,
+        "pcc": 0.8609549594968184,
+        "n_test": 3675,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "neuroblastoma",
+        "r2": 0.7253307236460982,
+        "rmse": 1.3214881630361144,
+        "pcc": 0.8521353392414943,
+        "n_test": 9937,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "oesophagus",
+        "r2": 0.7541049696349239,
+        "rmse": 1.2559936643818652,
+        "pcc": 0.8687873215032874,
+        "n_test": 11481,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "osteosarcoma",
+        "r2": 0.6818096109743571,
+        "rmse": 1.492681422006682,
+        "pcc": 0.8333628652293934,
+        "n_test": 3275,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "ovary",
+        "r2": 0.7513683797807044,
+        "rmse": 1.2847664928561557,
+        "pcc": 0.8683415347679054,
+        "n_test": 12652,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "pancreas",
+        "r2": 0.7547763703157747,
+        "rmse": 1.264294635326885,
+        "pcc": 0.8786872397036318,
+        "n_test": 9587,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "prostate",
+        "r2": 0.7874037853773334,
+        "rmse": 1.1779849263723616,
+        "pcc": 0.8886921260207616,
+        "n_test": 2260,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "rhabdomyosarcoma",
+        "r2": 0.7638512051547202,
+        "rmse": 1.2562941911972243,
+        "pcc": 0.8869487797611145,
+        "n_test": 2736,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "soft_tissue_other",
+        "r2": 0.7731975312644603,
+        "rmse": 1.3030888189244436,
+        "pcc": 0.897802864134517,
+        "n_test": 2833,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "stomach",
+        "r2": 0.742631462610257,
+        "rmse": 1.2929266825899777,
+        "pcc": 0.8626400639773666,
+        "n_test": 7145,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "thyroid",
+        "r2": 0.7709829313441593,
+        "rmse": 1.2685760561640458,
+        "pcc": 0.8808574146981266,
+        "n_test": 4567,
+        "n_drugs_unseen_in_train": 0
+      }
+    ],
+    "across_folds_mean": {
+      "r2_mean": 0.7116164302059793,
+      "r2_std": 0.06335226203143746,
+      "pcc_mean": 0.860074945543046,
+      "pcc_std": 0.020670772152020473,
+      "rmse_mean": 1.3670789024217156
+    },
+    "pair_pooled": {
+      "r2": 0.7231982944003734,
+      "pcc": 0.850441059500106,
+      "rmse": 1.3567748912675237,
+      "n_pooled": 279829
+    }
+  },
+  "site_blind": {
+    "per_fold": [
+      {
+        "fold": "aero_digestive_tract",
+        "r2": 0.7589014527417371,
+        "rmse": 1.2657524493174273,
+        "pcc": 0.8714837649076778,
+        "n_test": 24110,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "blood",
+        "r2": 0.5903916376714127,
+        "rmse": 1.657343784382062,
+        "pcc": 0.8236344089532086,
+        "n_test": 53351,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "bone",
+        "r2": 0.7063853591668303,
+        "rmse": 1.4368071690027193,
+        "pcc": 0.8414948585903126,
+        "n_test": 11667,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "breast",
+        "r2": 0.6922627437983409,
+        "rmse": 1.3833474130042562,
+        "pcc": 0.8411202148431445,
+        "n_test": 15910,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "digestive_system",
+        "r2": 0.7007404780154801,
+        "rmse": 1.388467853743796,
+        "pcc": 0.8467928638321573,
+        "n_test": 27930,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "kidney",
+        "r2": 0.7359778199449194,
+        "rmse": 1.2852930314412394,
+        "pcc": 0.8594254246435,
+        "n_test": 10425,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "lung",
+        "r2": 0.7052520023388265,
+        "rmse": 1.3529524957557504,
+        "pcc": 0.8566606018286806,
+        "n_test": 53726,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "nervous_system",
+        "r2": 0.7719642340000886,
+        "rmse": 1.208334827826627,
+        "pcc": 0.8789174729556202,
+        "n_test": 28525,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "pancreas",
+        "r2": 0.7547763703157747,
+        "rmse": 1.264294635326885,
+        "pcc": 0.8786872397036318,
+        "n_test": 9587,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "skin",
+        "r2": 0.7446506723177067,
+        "rmse": 1.3199910057550208,
+        "pcc": 0.8632565077036854,
+        "n_test": 17705,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "soft_tissue",
+        "r2": 0.7439358995194434,
+        "rmse": 1.3660590654348839,
+        "pcc": 0.8729339899179149,
+        "n_test": 6585,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "thyroid",
+        "r2": 0.7709829313441593,
+        "rmse": 1.2685760561640458,
+        "pcc": 0.8808574146981266,
+        "n_test": 4567,
+        "n_drugs_unseen_in_train": 0
+      },
+      {
+        "fold": "urogenital_system",
+        "r2": 0.7655559308203468,
+        "rmse": 1.2463007160653008,
+        "pcc": 0.8755258560253916,
+        "n_test": 31553,
+        "n_drugs_unseen_in_train": 0
+      }
+    ],
+    "across_folds_mean": {
+      "r2_mean": 0.7262905793842359,
+      "r2_std": 0.04752369638350669,
+      "pcc_mean": 0.8608300475848503,
+      "pcc_std": 0.017301030765714282,
+      "rmse_mean": 1.3418092694784625
+    },
+    "pair_pooled": {
+      "r2": 0.7127532006188672,
+      "pcc": 0.8443068683553615,
+      "rmse": 1.383139841139273,
+      "n_pooled": 295641
+    }
+  }
+}

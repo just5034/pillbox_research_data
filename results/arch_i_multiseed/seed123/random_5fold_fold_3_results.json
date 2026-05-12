@@ -1,0 +1,65 @@
+{
+  "args": {
+    "arch": "i",
+    "split": "random_5fold",
+    "fold": "fold_3",
+    "drug_emb": "clamp",
+    "hidden_dim": 64,
+    "num_layers": 3,
+    "heads": 4,
+    "dropout": 0.3,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "batch_size": 512,
+    "cells_per_batch": 2,
+    "accum_steps": 16,
+    "epochs": 200,
+    "patience": 30,
+    "device": "cuda",
+    "out_dir": "results/arch_i_multiseed/seed123",
+    "log_every": 5,
+    "cell_chunk": 4,
+    "seed": 123,
+    "no_pca_loadings": false,
+    "lr_schedule": "plateau",
+    "loss": "mse",
+    "infer_targets": false,
+    "expr_gate_edges": false,
+    "sim_k": 5,
+    "sim_alpha": 0.5,
+    "multitask_site": false,
+    "tissue_weight": 0.1,
+    "no_cpgpt_context": true,
+    "cross_attn_heads": 4,
+    "use_propagation": true,
+    "use_silencing": false,
+    "use_inactivation": false
+  },
+  "n_params": 1094466,
+  "training": {
+    "epochs_trained": 122,
+    "best_val_loss": 1.627,
+    "elapsed_s": 2182.2
+  },
+  "train_metrics": {
+    "r2": 0.7836,
+    "rmse": 1.233,
+    "pcc": 0.8864,
+    "n_samples": 177537,
+    "loss": 1.5203
+  },
+  "val_metrics": {
+    "r2": 0.7649,
+    "rmse": 1.2755,
+    "pcc": 0.8755,
+    "n_samples": 19620,
+    "loss": 1.627
+  },
+  "test_metrics": {
+    "r2": 0.7745,
+    "rmse": 1.2585,
+    "pcc": 0.8811,
+    "n_samples": 48762,
+    "loss": 1.5838
+  }
+}

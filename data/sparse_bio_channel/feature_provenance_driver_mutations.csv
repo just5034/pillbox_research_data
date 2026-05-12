@@ -1,0 +1,21 @@
+feature_name,channel,gene,encoding,source,rationale,in_output
+TP53,driver_mutation,TP53,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,"pan-cancer driver, master regulator of DNA damage response",True
+KRAS,driver_mutation,KRAS,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,"RAS-MAPK signaling; G12 hotspots druggable (sotorasib, adagrasib)",True
+NRAS,driver_mutation,NRAS,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,"RAS-MAPK; melanoma, leukemia",True
+BRAF,driver_mutation,BRAF,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,MAPK; V600E predicts BRAF inhibitor response,True
+PIK3CA,driver_mutation,PIK3CA,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,PI3K-mTOR signaling; E545 and H1047 hotspots,True
+PTEN,driver_mutation,PTEN,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,PI3K negative regulator; loss-of-function tumor suppressor,True
+EGFR,driver_mutation,EGFR,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,RTK; exon19 del and L858R predict EGFR-TKI response,True
+APC,driver_mutation,APC,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,WNT pathway; colorectal cancer,True
+RB1,driver_mutation,RB1,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,cell-cycle checkpoint; CDK4/6i response modifier,True
+CDKN2A,driver_mutation,CDKN2A,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,p16; cell-cycle checkpoint; frequently silenced,True
+MYC,driver_mutation,MYC,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,pan-cancer proliferation driver,True
+BRCA1,driver_mutation,BRCA1,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,homologous recombination; PARPi response,True
+BRCA2,driver_mutation,BRCA2,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,homologous recombination; PARPi response,True
+STK11,driver_mutation,STK11,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,lung adenocarcinoma; immune evasion,True
+NF1,driver_mutation,NF1,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,RAS-MAPK negative regulator,True
+ATM,driver_mutation,ATM,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,DNA damage response; radiation/PARPi response,True
+IDH1,driver_mutation,IDH1,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,"glioma, AML; R132 hotspot creates 2-hydroxyglutarate",False
+IDH2,driver_mutation,IDH2,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,AML; R140 and R172 hotspots,False
+SMAD4,driver_mutation,SMAD4,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,"TGF-beta pathway; pancreatic, colorectal",True
+VHL,driver_mutation,VHL,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,hypoxia response; renal cell carcinoma,False

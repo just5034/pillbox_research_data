@@ -1,0 +1,34 @@
+{
+  "channel": "driver_mutation",
+  "shape": [
+    901,
+    17
+  ],
+  "features": [
+    "TP53",
+    "KRAS",
+    "NRAS",
+    "BRAF",
+    "PIK3CA",
+    "PTEN",
+    "EGFR",
+    "APC",
+    "RB1",
+    "CDKN2A",
+    "MYC",
+    "BRCA1",
+    "BRCA2",
+    "STK11",
+    "NF1",
+    "ATM",
+    "SMAD4"
+  ],
+  "features_missing_from_source": [
+    "IDH1",
+    "IDH2",
+    "VHL"
+  ],
+  "cells_missing_from_source": 21,
+  "fill_strategy_for_missing_cells": "0 (absence)",
+  "normalization": "none (binary channel)"
+}

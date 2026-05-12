@@ -1,0 +1,79 @@
+{
+  "model": "XGB_paired_CLAMP",
+  "split": "site_blind",
+  "n_folds": 13,
+  "per_fold": {
+    "aero_digestive_tract": {
+      "r2": 0.7744,
+      "rmse": 1.26,
+      "pcc": 0.8807
+    },
+    "blood": {
+      "r2": 0.5858,
+      "rmse": 1.7033,
+      "pcc": 0.8232
+    },
+    "bone": {
+      "r2": 0.7359,
+      "rmse": 1.3894,
+      "pcc": 0.8582
+    },
+    "breast": {
+      "r2": 0.7269,
+      "rmse": 1.3378,
+      "pcc": 0.8531
+    },
+    "digestive_system": {
+      "r2": 0.7356,
+      "rmse": 1.3418,
+      "pcc": 0.8582
+    },
+    "kidney": {
+      "r2": 0.7683,
+      "rmse": 1.2417,
+      "pcc": 0.8771
+    },
+    "lung": {
+      "r2": 0.7476,
+      "rmse": 1.2863,
+      "pcc": 0.8714
+    },
+    "nervous_system": {
+      "r2": 0.7879,
+      "rmse": 1.1941,
+      "pcc": 0.8877
+    },
+    "pancreas": {
+      "r2": 0.7915,
+      "rmse": 1.2003,
+      "pcc": 0.8941
+    },
+    "skin": {
+      "r2": 0.7569,
+      "rmse": 1.3231,
+      "pcc": 0.8702
+    },
+    "soft_tissue": {
+      "r2": 0.7735,
+      "rmse": 1.315,
+      "pcc": 0.8824
+    },
+    "thyroid": {
+      "r2": 0.7857,
+      "rmse": 1.2636,
+      "pcc": 0.8896
+    },
+    "urogenital_system": {
+      "r2": 0.7871,
+      "rmse": 1.2217,
+      "pcc": 0.8882
+    }
+  },
+  "summary": {
+    "mean_r2": 0.7505,
+    "std_r2": 0.0521,
+    "mean_rmse": 1.3137,
+    "mean_pcc": 0.8719,
+    "pct_r2_positive": 100.0
+  }
+}

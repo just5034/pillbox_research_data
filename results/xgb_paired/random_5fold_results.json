@@ -1,0 +1,39 @@
+{
+  "model": "XGB_paired_CLAMP",
+  "split": "random_5fold",
+  "n_folds": 5,
+  "per_fold": {
+    "fold_0": {
+      "r2": 0.7567,
+      "rmse": 1.3003,
+      "pcc": 0.8706
+    },
+    "fold_1": {
+      "r2": 0.7787,
+      "rmse": 1.2556,
+      "pcc": 0.8826
+    },
+    "fold_2": {
+      "r2": 0.7794,
+      "rmse": 1.2431,
+      "pcc": 0.8829
+    },
+    "fold_3": {
+      "r2": 0.7752,
+      "rmse": 1.2565,
+      "pcc": 0.8805
+    },
+    "fold_4": {
+      "r2": 0.7843,
+      "rmse": 1.2264,
+      "pcc": 0.8859
+    }
+  },
+  "summary": {
+    "mean_r2": 0.7749,
+    "std_r2": 0.0095,
+    "mean_rmse": 1.2564,
+    "mean_pcc": 0.8805,
+    "pct_r2_positive": 100.0
+  }
+}

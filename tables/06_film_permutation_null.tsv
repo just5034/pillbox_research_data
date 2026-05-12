@@ -1,0 +1,4 @@
+comparison	observed_pearson_r	null_mean_r	null_std	null_p95	null_max	p_one_sided	p_two_sided	verdict
+seed42_vs_seed7	+0.5281	+0.5410	0.0993	+0.6911	+0.7993	0.5654	0.5654	NOT SIGNIFICANT
+seed42_vs_seed123	+0.6754	+0.6009	0.0977	+0.7496	+0.8568	0.2298	0.2298	NOT SIGNIFICANT
+seed7_vs_seed123	+0.5598	+0.5168	0.1105	+0.6904	+0.7672	0.3666	0.3666	NOT SIGNIFICANT

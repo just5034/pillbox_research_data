@@ -1,0 +1,70 @@
+feature_name,channel,gene,encoding,source,categories,rationale
+ABCB1,target_expression,ABCB1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,transport,efflux / drug transporter
+AKT3,target_expression,AKT3,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+AURKA,target_expression,AURKA,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+AURKB,target_expression,AURKB,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+AXL,target_expression,AXL,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+BCL2,target_expression,BCL2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+BIRC5,target_expression,BIRC5,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+BTK,target_expression,BTK,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+CAPN1,target_expression,CAPN1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+CDC7,target_expression,CDC7,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+CDK1,target_expression,CDK1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+CDK2,target_expression,CDK2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+CDK6,target_expression,CDK6,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+CDKN2A,target_expression,CDKN2A,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,driver_expr,canonical oncogenic driver expression
+CHEK1,target_expression,CHEK1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+CYP3A5,target_expression,CYP3A5,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,metabolism,drug-metabolizing enzyme (Relling & Evans 2015)
+DDR1,target_expression,DDR1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+DDR2,target_expression,DDR2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+DPYD,target_expression,DPYD,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,metabolism,drug-metabolizing enzyme (Relling & Evans 2015)
+EEF2K,target_expression,EEF2K,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+EGFR,target_expression,EGFR,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target|driver_expr,GDSC drug target; canonical oncogenic driver expression
+EGLN1,target_expression,EGLN1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+ERBB2,target_expression,ERBB2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+ERBB3,target_expression,ERBB3,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+FAS,target_expression,FAS,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+FGFR1,target_expression,FGFR1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+FGFR3,target_expression,FGFR3,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+FLT3,target_expression,FLT3,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+FYN,target_expression,FYN,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+GLS,target_expression,GLS,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+GSTP1,target_expression,GSTP1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,metabolism,drug-metabolizing enzyme (Relling & Evans 2015)
+HIPK2,target_expression,HIPK2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+IDH1,target_expression,IDH1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,driver_expr,canonical oncogenic driver expression
+IDH2,target_expression,IDH2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,driver_expr,canonical oncogenic driver expression
+IRAK1,target_expression,IRAK1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+JAK1,target_expression,JAK1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+JAK2,target_expression,JAK2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+KIF11,target_expression,KIF11,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+KRAS,target_expression,KRAS,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,driver_expr,canonical oncogenic driver expression
+LCK,target_expression,LCK,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+LRRK2,target_expression,LRRK2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+MDM2,target_expression,MDM2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+MET,target_expression,MET,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+MYC,target_expression,MYC,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,driver_expr,canonical oncogenic driver expression
+NAT1,target_expression,NAT1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,metabolism,drug-metabolizing enzyme (Relling & Evans 2015)
+NRAS,target_expression,NRAS,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,driver_expr,canonical oncogenic driver expression
+NTRK1,target_expression,NTRK1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+PAK1,target_expression,PAK1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+PARP1,target_expression,PARP1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+PARP6,target_expression,PARP6,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+PDGFRA,target_expression,PDGFRA,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+PDK1,target_expression,PDK1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+PIM1,target_expression,PIM1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+PIM2,target_expression,PIM2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+PIM3,target_expression,PIM3,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+PLK2,target_expression,PLK2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+PORCN,target_expression,PORCN,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+PTEN,target_expression,PTEN,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,driver_expr,canonical oncogenic driver expression
+RAC3,target_expression,RAC3,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+RET,target_expression,RET,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+ROCK2,target_expression,ROCK2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+SGK3,target_expression,SGK3,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+SMARCA2,target_expression,SMARCA2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+SMARCA4,target_expression,SMARCA4,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+SMO,target_expression,SMO,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+SYK,target_expression,SYK,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+TTK,target_expression,TTK,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+TYMS,target_expression,TYMS,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target
+WEE1,target_expression,WEE1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug_target,GDSC drug target

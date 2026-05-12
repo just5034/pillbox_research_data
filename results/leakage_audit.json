@@ -1,0 +1,322 @@
+{
+  "counts": {
+    "INFO": 7,
+    "CLEAN": 9,
+    "UNCLASSIFIED": 17,
+    "LEAKY-M2": 6
+  },
+  "findings": [
+    {
+      "file": "probe_cpgpt_representations.py",
+      "line": 61,
+      "match": "fit_transform",
+      "code": "y = le.fit_transform(y)",
+      "classification": "INFO",
+      "note": "LabelEncoder.fit_transform on tissue/histology labels \u2014 supervised probe target encoding"
+    },
+    {
+      "file": "probe_cpgpt_representations.py",
+      "line": 82,
+      "match": "StandardScaler",
+      "code": "scaler = StandardScaler()",
+      "classification": "CLEAN",
+      "note": "Per-fold StandardScaler on X[tr] inside StratifiedKFold"
+    },
+    {
+      "file": "probe_cpgpt_representations.py",
+      "line": 83,
+      "match": "fit_transform",
+      "code": "X_tr = scaler.fit_transform(X[tr])",
+      "classification": "UNCLASSIFIED",
+      "note": ""
+    },
+    {
+      "file": "probe_cpgpt_representations.py",
+      "line": 86,
+      "match": "fit",
+      "code": "clf.fit(X_tr, y[tr])",
+      "classification": "CLEAN",
+      "note": "Per-fold supervised classifier fit on X[tr]"
+    },
+    {
+      "file": "probe_cpgpt_representations.py",
+      "line": 115,
+      "match": "StandardScaler",
+      "code": "scaler = StandardScaler()",
+      "classification": "CLEAN",
+      "note": "Per-fold StandardScaler on X[tr]"
+    },
+    {
+      "file": "probe_cpgpt_representations.py",
+      "line": 116,
+      "match": "fit_transform",
+      "code": "X_tr = scaler.fit_transform(X[tr])",
+      "classification": "UNCLASSIFIED",
+      "note": ""
+    },
+    {
+      "file": "probe_cpgpt_representations.py",
+      "line": 119,
+      "match": "fit",
+      "code": "clf.fit(X_tr, y[tr])",
+      "classification": "CLEAN",
+      "note": "Per-fold supervised classifier fit on X[tr]"
+    },
+    {
+      "file": "run_hard_splits.py",
+      "line": 112,
+      "match": "NearestNeighbors",
+      "code": "nn_model = NearestNeighbors(n_neighbors=args.sim_k + 1, metric=\"cosine\")",
+      "classification": "UNCLASSIFIED",
+      "note": ""
+    },
+    {
+      "file": "run_hard_splits.py",
+      "line": 113,
+      "match": "fit",
+      "code": "nn_model.fit(expr_np)",
+      "classification": "LEAKY-M2",
+      "note": "NearestNeighbors.fit on expr_by_wide (all 987 cells) for sim_aug \u2014 test cells in the kNN graph"
+    },
+    {
+      "file": "run_transcdr_benchmark.py",
+      "line": 154,
+      "match": "RobustScaler",
+      "code": "scaler = RobustScaler()",
+      "classification": "CLEAN",
+      "note": "RobustScaler fit on cell_emb[tr] only"
+    },
+    {
+      "file": "run_transcdr_benchmark.py",
+      "line": 155,
+      "match": "fit_transform",
+      "code": "X_cell_tr = scaler.fit_transform(cell_emb[tr])",
+      "classification": "UNCLASSIFIED",
+      "note": ""
+    },
+    {
+      "file": "run_xgb_hard_splits.py",
+      "line": 113,
+      "match": "RobustScaler",
+      "code": "scaler = RobustScaler()",
+      "classification": "CLEAN",
+      "note": "RobustScaler fit on X_tr only (train slice), then transform val/test"
+    },
+    {
+      "file": "run_xgb_hard_splits.py",
+      "line": 114,
+      "match": "fit_transform",
+      "code": "X_tr[:, :n_cell_dim] = scaler.fit_transform(X_tr[:, :n_cell_dim])",
+      "classification": "UNCLASSIFIED",
+      "note": ""
+    },
+    {
+      "file": "run_xgb_hard_splits.py",
+      "line": 123,
+      "match": "fit",
+      "code": "model.fit(X_tr, y_tr)",
+      "classification": "CLEAN",
+      "note": "HistGradientBoostingRegressor fit on (X_tr, y_tr) \u2014 supervised model on train"
+    },
+    {
+      "file": "run_xgb_mutation_ablation.py",
+      "line": 54,
+      "match": "RobustScaler",
+      "code": "scaler = RobustScaler()",
+      "classification": "CLEAN",
+      "note": "RobustScaler fit on X_tr only"
+    },
+    {
+      "file": "run_xgb_mutation_ablation.py",
+      "line": 55,
+      "match": "fit_transform",
+      "code": "X_tr[:, :n_scale_cols] = scaler.fit_transform(X_tr[:, :n_scale_cols])",
+      "classification": "UNCLASSIFIED",
+      "note": ""
+    },
+    {
+      "file": "run_xgb_mutation_ablation.py",
+      "line": 62,
+      "match": "fit",
+      "code": "model.fit(X_tr, y_tr)",
+      "classification": "CLEAN",
+      "note": "HistGradientBoostingRegressor fit on train"
+    },
+    {
+      "file": "train_gnn.py",
+      "line": 199,
+      "match": "NearestNeighbors",
+      "code": "nn_model = NearestNeighbors(n_neighbors=args.sim_k + 1, metric=\"cosine\")",
+      "classification": "UNCLASSIFIED",
+      "note": ""
+    },
+    {
+      "file": "train_gnn.py",
+      "line": 200,
+      "match": "fit",
+      "code": "nn_model.fit(expr_np)",
+      "classification": "LEAKY-M2",
+      "note": "NearestNeighbors.fit on expr_by_wide (all 987 cells) for sim_aug \u2014 test cells in the kNN graph"
+    },
+    {
+      "file": "scripts/audit_fit_calls.py",
+      "line": 41,
+      "match": "f_regression",
+      "code": "(re.compile(r\"\\bf_regression\\b\"), \"f_regression\"),",
+      "classification": "UNCLASSIFIED",
+      "note": ""
+    },
+    {
+      "file": "scripts/dump_arch_i_predictions.py",
+      "line": 91,
+      "match": "NearestNeighbors",
+      "code": "nn_model = NearestNeighbors(n_neighbors=args[\"sim_k\"] + 1, metric=\"cosine\")",
+      "classification": "UNCLASSIFIED",
+      "note": ""
+    },
+    {
+      "file": "scripts/dump_arch_i_predictions.py",
+      "line": 92,
+      "match": "fit",
+      "code": "nn_model.fit(expr_np)",
+      "classification": "LEAKY-M2",
+      "note": "NearestNeighbors.fit on full expr \u2014 only used for inference re-loading, but matches the trained-time graph (which was leaky)"
+    },
+    {
+      "file": "scripts/encode_drugs.py",
+      "line": 553,
+      "match": "fit_transform",
+      "code": "coords = tsne.fit_transform(arr_ecfp)",
+      "classification": "INFO",
+      "note": "TSNE.fit_transform \u2014 visualization only"
+    },
+    {
+      "file": "scripts/encode_drugs_clamp.py",
+      "line": 249,
+      "match": "fit_transform",
+      "code": "coords = tsne.fit_transform(embeddings)",
+      "classification": "INFO",
+      "note": "TSNE.fit_transform \u2014 visualization only"
+    },
+    {
+      "file": "scripts/encode_drugs_clamp.py",
+      "line": 277,
+      "match": "PCA",
+      "code": "pca = PCA(n_components=2, random_state=RANDOM_STATE)",
+      "classification": "INFO",
+      "note": "PCA.fit_transform on ECFP for 2-D viz only"
+    },
+    {
+      "file": "scripts/encode_drugs_clamp.py",
+      "line": 278,
+      "match": "fit_transform",
+      "code": "ecfp_2d = pca.fit_transform(ecfp.astype(float))",
+      "classification": "UNCLASSIFIED",
+      "note": ""
+    },
+    {
+      "file": "scripts/encode_drugs_clamp.py",
+      "line": 285,
+      "match": "PCA",
+      "code": "clamp_2d = PCA(n_components=2, random_state=RANDOM_STATE).fit_transform(embeddings)",
+      "classification": "INFO",
+      "note": "PCA.fit_transform on CLAMP for 2-D viz only"
+    },
+    {
+      "file": "scripts/encode_gene_expr.py",
+      "line": 173,
+      "match": "StandardScaler",
+      "code": "scaler = StandardScaler()",
+      "classification": "LEAKY-M2",
+      "note": "StandardScaler.fit_transform on full expression matrix (all 987 cells)"
+    },
+    {
+      "file": "scripts/encode_gene_expr.py",
+      "line": 174,
+      "match": "fit_transform",
+      "code": "scaled = scaler.fit_transform(expr_matrix)",
+      "classification": "UNCLASSIFIED",
+      "note": ""
+    },
+    {
+      "file": "scripts/encode_gene_expr.py",
+      "line": 176,
+      "match": "PCA",
+      "code": "pca = PCA(n_components=n_components, random_state=RANDOM_STATE)",
+      "classification": "UNCLASSIFIED",
+      "note": ""
+    },
+    {
+      "file": "scripts/encode_gene_expr.py",
+      "line": 177,
+      "match": "fit_transform",
+      "code": "embeddings = pca.fit_transform(scaled)",
+      "classification": "LEAKY-M2",
+      "note": "PCA.fit_transform on full standardized expression matrix"
+    },
+    {
+      "file": "scripts/encode_gene_expr.py",
+      "line": 181,
+      "match": "PCA",
+      "code": "f\"PCA({n_components}): {embeddings.shape[1]} components, \"",
+      "classification": "UNCLASSIFIED",
+      "note": ""
+    },
+    {
+      "file": "scripts/encode_gene_expr.py",
+      "line": 363,
+      "match": "StandardScaler",
+      "code": "scaler_full = StandardScaler()",
+      "classification": "LEAKY-M2",
+      "note": "StandardScaler.fit_transform on full expression matrix (RMT eigenvalue analysis path)"
+    },
+    {
+      "file": "scripts/encode_gene_expr.py",
+      "line": 364,
+      "match": "fit_transform",
+      "code": "scaled_full = scaler_full.fit_transform(expr_matrix)",
+      "classification": "UNCLASSIFIED",
+      "note": ""
+    },
+    {
+      "file": "scripts/encode_gene_expr.py",
+      "line": 365,
+      "match": "PCA",
+      "code": "pca_full = PCA(random_state=RANDOM_STATE)",
+      "classification": "UNCLASSIFIED",
+      "note": ""
+    },
+    {
+      "file": "scripts/encode_methylation_cpgpt.py",
+      "line": 376,
+      "match": "PCA",
+      "code": "pca = PCA(n_components=2, random_state=RANDOM_STATE)",
+      "classification": "INFO",
+      "note": "PCA.fit_transform for 2-D embedding visualization only"
+    },
+    {
+      "file": "scripts/encode_methylation_cpgpt.py",
+      "line": 377,
+      "match": "fit_transform",
+      "code": "coords = pca.fit_transform(embeddings)",
+      "classification": "UNCLASSIFIED",
+      "note": ""
+    },
+    {
+      "file": "src/visualization/plot_gse270494.py",
+      "line": 311,
+      "match": "StandardScaler",
+      "code": "scaler = StandardScaler()",
+      "classification": "INFO",
+      "note": "StandardScaler for visualization only"
+    },
+    {
+      "file": "src/visualization/plot_gse270494.py",
+      "line": 312,
+      "match": "fit_transform",
+      "code": "arr_scaled = scaler.fit_transform(df_meth_subset.T).T",
+      "classification": "UNCLASSIFIED",
+      "note": ""
+    }
+  ]
+}

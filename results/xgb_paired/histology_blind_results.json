@@ -1,0 +1,204 @@
+{
+  "model": "XGB_paired_CLAMP",
+  "split": "histology_blind",
+  "n_folds": 38,
+  "per_fold": {
+    "B_cell_leukemia": {
+      "r2": 0.7543,
+      "rmse": 1.3249,
+      "pcc": 0.8756
+    },
+    "B_cell_lymphoma": {
+      "r2": 0.7483,
+      "rmse": 1.3161,
+      "pcc": 0.8669
+    },
+    "Burkitt_lymphoma": {
+      "r2": 0.7811,
+      "rmse": 1.2075,
+      "pcc": 0.8849
+    },
+    "Hodgkin_lymphoma": {
+      "r2": 0.7372,
+      "rmse": 1.2872,
+      "pcc": 0.8598
+    },
+    "acute_myeloid_leukaemia": {
+      "r2": 0.7219,
+      "rmse": 1.4103,
+      "pcc": 0.8501
+    },
+    "bladder": {
+      "r2": 0.8082,
+      "rmse": 1.1426,
+      "pcc": 0.8994
+    },
+    "breast": {
+      "r2": 0.7269,
+      "rmse": 1.3378,
+      "pcc": 0.8531
+    },
+    "cervix": {
+      "r2": 0.7921,
+      "rmse": 1.2193,
+      "pcc": 0.8902
+    },
+    "chronic_myeloid_leukaemia": {
+      "r2": 0.7025,
+      "rmse": 1.4936,
+      "pcc": 0.8414
+    },
+    "endometrium": {
+      "r2": 0.7964,
+      "rmse": 1.2018,
+      "pcc": 0.8942
+    },
+    "ewings_sarcoma": {
+      "r2": 0.7437,
+      "rmse": 1.358,
+      "pcc": 0.8685
+    },
+    "glioma": {
+      "r2": 0.8083,
+      "rmse": 1.1373,
+      "pcc": 0.9011
+    },
+    "haematopoietic_neoplasm other": {
+      "r2": 0.7378,
+      "rmse": 1.3992,
+      "pcc": 0.8641
+    },
+    "head and neck": {
+      "r2": 0.7864,
+      "rmse": 1.2431,
+      "pcc": 0.8872
+    },
+    "kidney": {
+      "r2": 0.7682,
+      "rmse": 1.2408,
+      "pcc": 0.8771
+    },
+    "large_intestine": {
+      "r2": 0.6902,
+      "rmse": 1.4369,
+      "pcc": 0.8473
+    },
+    "liver": {
+      "r2": 0.775,
+      "rmse": 1.2225,
+      "pcc": 0.8804
+    },
+    "lung_NSCLC_adenocarcinoma": {
+      "r2": 0.7579,
+      "rmse": 1.2904,
+      "pcc": 0.8723
+    },
+    "lung_NSCLC_large cell": {
+      "r2": 0.7898,
+      "rmse": 1.1773,
+      "pcc": 0.889
+    },
+    "lung_NSCLC_not specified": {
+      "r2": 0.7444,
+      "rmse": 1.2635,
+      "pcc": 0.8644
+    },
+    "lung_NSCLC_squamous_cell_carcinoma": {
+      "r2": 0.7958,
+      "rmse": 1.156,
+      "pcc": 0.8924
+    },
+    "lung_small_cell_carcinoma": {
+      "r2": 0.7483,
+      "rmse": 1.2619,
+      "pcc": 0.8708
+    },
+    "lymphoblastic_T_cell_leukaemia": {
+      "r2": 0.7931,
+      "rmse": 1.1852,
+      "pcc": 0.8913
+    },
+    "lymphoblastic_leukemia": {
+      "r2": 0.7941,
+      "rmse": 1.2111,
+      "pcc": 0.8957
+    },
+    "lymphoid_neoplasm other": {
+      "r2": 0.6947,
+      "rmse": 1.4549,
+      "pcc": 0.836
+    },
+    "melanoma": {
+      "r2": 0.7496,
+      "rmse": 1.3431,
+      "pcc": 0.866
+    },
+    "mesothelioma": {
+      "r2": 0.7169,
+      "rmse": 1.3079,
+      "pcc": 0.8777
+    },
+    "myeloma": {
+      "r2": 0.7877,
+      "rmse": 1.1755,
+      "pcc": 0.888
+    },
+    "neuroblastoma": {
+      "r2": 0.7498,
+      "rmse": 1.2846,
+      "pcc": 0.8679
+    },
+    "oesophagus": {
+      "r2": 0.762,
+      "rmse": 1.2736,
+      "pcc": 0.8754
+    },
+    "osteosarcoma": {
+      "r2": 0.7028,
+      "rmse": 1.4892,
+      "pcc": 0.8406
+    },
+    "ovary": {
+      "r2": 0.7873,
+      "rmse": 1.2233,
+      "pcc": 0.8879
+    },
+    "pancreas": {
+      "r2": 0.7915,
+      "rmse": 1.2003,
+      "pcc": 0.8941
+    },
+    "prostate": {
+      "r2": 0.7904,
+      "rmse": 1.2043,
+      "pcc": 0.8941
+    },
+    "rhabdomyosarcoma": {
+      "r2": 0.809,
+      "rmse": 1.15,
+      "pcc": 0.8997
+    },
+    "soft_tissue_other": {
+      "r2": 0.7845,
+      "rmse": 1.3079,
+      "pcc": 0.8982
+    },
+    "stomach": {
+      "r2": 0.7599,
+      "rmse": 1.2844,
+      "pcc": 0.8733
+    },
+    "thyroid": {
+      "r2": 0.7857,
+      "rmse": 1.2636,
+      "pcc": 0.8896
+    }
+  },
+  "summary": {
+    "mean_r2": 0.7625,
+    "std_r2": 0.0332,
+    "mean_rmse": 1.276,
+    "mean_pcc": 0.8765,
+    "pct_r2_positive": 100.0
+  }
+}

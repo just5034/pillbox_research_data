@@ -1,0 +1,14 @@
+probe_id,channel,gene,source,rationale,literature_ref,in_output
+cg12434587,pharmaco_cpg,MGMT,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation silences MGMT; temozolomide response,Hegi et al. 2005 NEJM,True
+cg12981137,pharmaco_cpg,MGMT,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation,Hegi et al. 2005 NEJM,True
+cg02941816,pharmaco_cpg,MGMT,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation,Hegi et al. 2005 NEJM,True
+cg00893636,pharmaco_cpg,MLH1,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),"promoter methylation silences MLH1; MSI phenotype, 5-FU resistance",Herman et al. 1998 PNAS,True
+cg11600697,pharmaco_cpg,MLH1,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation,Herman et al. 1998 PNAS,True
+cg23658326,pharmaco_cpg,MLH1,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation,Herman et al. 1998 PNAS,True
+cg08993267,pharmaco_cpg,BRCA1,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation silences BRCA1; PARP inhibitor response,Esteller et al. 2000 JNCI,True
+cg19531713,pharmaco_cpg,BRCA1,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation,Esteller et al. 2000 JNCI,True
+cg04658354,pharmaco_cpg,BRCA1,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation,Esteller et al. 2000 JNCI,True
+cg13601799,pharmaco_cpg,CDKN2A,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation silences p16; cell-cycle checkpoint loss,Herman et al. 1995 Cancer Res,True
+cg03079681,pharmaco_cpg,CDKN2A,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation,Herman et al. 1995 Cancer Res,True
+cg06928838,pharmaco_cpg,GSTP1,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation; platinum response modifier,Esteller et al. 1998,True
+cg21554552,pharmaco_cpg,RASSF1A,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),pan-cancer tumor-suppressor silencing,Dammann et al. 2000 Nat Genet,True

@@ -1,0 +1,100 @@
+feature_name,channel,gene,encoding,source,rationale,in_output,probe_id,literature_ref,categories
+TP53,mutations,TP53,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,"pan-cancer driver, master regulator of DNA damage response",True,,,
+KRAS,mutations,KRAS,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,"RAS-MAPK signaling; G12 hotspots druggable (sotorasib, adagrasib)",True,,,
+NRAS,mutations,NRAS,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,"RAS-MAPK; melanoma, leukemia",True,,,
+BRAF,mutations,BRAF,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,MAPK; V600E predicts BRAF inhibitor response,True,,,
+PIK3CA,mutations,PIK3CA,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,PI3K-mTOR signaling; E545 and H1047 hotspots,True,,,
+PTEN,mutations,PTEN,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,PI3K negative regulator; loss-of-function tumor suppressor,True,,,
+EGFR,mutations,EGFR,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,RTK; exon19 del and L858R predict EGFR-TKI response,True,,,
+APC,mutations,APC,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,WNT pathway; colorectal cancer,True,,,
+RB1,mutations,RB1,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,cell-cycle checkpoint; CDK4/6i response modifier,True,,,
+CDKN2A,mutations,CDKN2A,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,p16; cell-cycle checkpoint; frequently silenced,True,,,
+MYC,mutations,MYC,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,pan-cancer proliferation driver,True,,,
+BRCA1,mutations,BRCA1,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,homologous recombination; PARPi response,True,,,
+BRCA2,mutations,BRCA2,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,homologous recombination; PARPi response,True,,,
+STK11,mutations,STK11,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,lung adenocarcinoma; immune evasion,True,,,
+NF1,mutations,NF1,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,RAS-MAPK negative regulator,True,,,
+ATM,mutations,ATM,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,DNA damage response; radiation/PARPi response,True,,,
+SMAD4,mutations,SMAD4,"binary (1 = any non-silent mutation, 0 = none)",DepMap 24Q4 via build_mutation_features.py -> mutation_matrix.csv.gz,"TGF-beta pathway; pancreatic, colorectal",True,,,
+,cpgs,MGMT,,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation silences MGMT; temozolomide response,True,cg12434587,Hegi et al. 2005 NEJM,
+,cpgs,MGMT,,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation,True,cg12981137,Hegi et al. 2005 NEJM,
+,cpgs,MGMT,,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation,True,cg02941816,Hegi et al. 2005 NEJM,
+,cpgs,MLH1,,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),"promoter methylation silences MLH1; MSI phenotype, 5-FU resistance",True,cg00893636,Herman et al. 1998 PNAS,
+,cpgs,MLH1,,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation,True,cg11600697,Herman et al. 1998 PNAS,
+,cpgs,MLH1,,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation,True,cg23658326,Herman et al. 1998 PNAS,
+,cpgs,BRCA1,,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation silences BRCA1; PARP inhibitor response,True,cg08993267,Esteller et al. 2000 JNCI,
+,cpgs,BRCA1,,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation,True,cg19531713,Esteller et al. 2000 JNCI,
+,cpgs,BRCA1,,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation,True,cg04658354,Esteller et al. 2000 JNCI,
+,cpgs,CDKN2A,,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation silences p16; cell-cycle checkpoint loss,True,cg13601799,Herman et al. 1995 Cancer Res,
+,cpgs,CDKN2A,,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation,True,cg03079681,Herman et al. 1995 Cancer Res,
+,cpgs,GSTP1,,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),promoter methylation; platinum response modifier,True,cg06928838,Esteller et al. 1998,
+,cpgs,RASSF1A,,GSE68379 raw 485k beta matrix (Matrix.processed.txt.gz),pan-cancer tumor-suppressor silencing,True,cg21554552,Dammann et al. 2000 Nat Genet,
+ABCB1,expression,ABCB1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,efflux / drug transporter,,,,transport
+AKT3,expression,AKT3,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+AURKA,expression,AURKA,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+AURKB,expression,AURKB,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+AXL,expression,AXL,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+BCL2,expression,BCL2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+BIRC5,expression,BIRC5,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+BTK,expression,BTK,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+CAPN1,expression,CAPN1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+CDC7,expression,CDC7,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+CDK1,expression,CDK1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+CDK2,expression,CDK2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+CDK6,expression,CDK6,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+CDKN2A,expression,CDKN2A,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,canonical oncogenic driver expression,,,,driver_expr
+CHEK1,expression,CHEK1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+CYP3A5,expression,CYP3A5,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug-metabolizing enzyme (Relling & Evans 2015),,,,metabolism
+DDR1,expression,DDR1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+DDR2,expression,DDR2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+DPYD,expression,DPYD,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug-metabolizing enzyme (Relling & Evans 2015),,,,metabolism
+EEF2K,expression,EEF2K,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+EGFR,expression,EGFR,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target; canonical oncogenic driver expression,,,,drug_target|driver_expr
+EGLN1,expression,EGLN1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+ERBB2,expression,ERBB2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+ERBB3,expression,ERBB3,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+FAS,expression,FAS,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+FGFR1,expression,FGFR1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+FGFR3,expression,FGFR3,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+FLT3,expression,FLT3,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+FYN,expression,FYN,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+GLS,expression,GLS,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+GSTP1,expression,GSTP1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug-metabolizing enzyme (Relling & Evans 2015),,,,metabolism
+HIPK2,expression,HIPK2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+IDH1,expression,IDH1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,canonical oncogenic driver expression,,,,driver_expr
+IDH2,expression,IDH2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,canonical oncogenic driver expression,,,,driver_expr
+IRAK1,expression,IRAK1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+JAK1,expression,JAK1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+JAK2,expression,JAK2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+KIF11,expression,KIF11,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+KRAS,expression,KRAS,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,canonical oncogenic driver expression,,,,driver_expr
+LCK,expression,LCK,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+LRRK2,expression,LRRK2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+MDM2,expression,MDM2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+MET,expression,MET,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+MYC,expression,MYC,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,canonical oncogenic driver expression,,,,driver_expr
+NAT1,expression,NAT1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,drug-metabolizing enzyme (Relling & Evans 2015),,,,metabolism
+NRAS,expression,NRAS,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,canonical oncogenic driver expression,,,,driver_expr
+NTRK1,expression,NTRK1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+PAK1,expression,PAK1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+PARP1,expression,PARP1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+PARP6,expression,PARP6,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+PDGFRA,expression,PDGFRA,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+PDK1,expression,PDK1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+PIM1,expression,PIM1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+PIM2,expression,PIM2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+PIM3,expression,PIM3,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+PLK2,expression,PLK2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+PORCN,expression,PORCN,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+PTEN,expression,PTEN,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,canonical oncogenic driver expression,,,,driver_expr
+RAC3,expression,RAC3,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+RET,expression,RET,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+ROCK2,expression,ROCK2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+SGK3,expression,SGK3,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+SMARCA2,expression,SMARCA2,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+SMARCA4,expression,SMARCA4,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+SMO,expression,SMO,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+SYK,expression,SYK,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+TTK,expression,TTK,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+TYMS,expression,TYMS,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target
+WEE1,expression,WEE1,z-scored log-RMA expression,GDSC RMA via ml_with_gene_expr.csv.gz,GDSC drug target,,,,drug_target

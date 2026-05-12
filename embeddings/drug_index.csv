@@ -1,0 +1,376 @@
+drug_name,ecfp_row_idx,onehot_idx,has_smiles,target,pathway,rank,samples
+Avagacestat,0.0,0,True,"Amyloid beta20, Amyloid beta40",Other,1,916
+SB505124,1.0,1,True,"TGFBR1, ACVR1B, ACVR1C",RTK signaling,2,914
+CHIR-99021,2.0,2,True,"GSK3A, GSK3B",WNT signaling,3,913
+Doxorubicin,3.0,3,True,Anthracycline,DNA replication,4,913
+UNC0638,4.0,4,True,"G9A, GLP",Chromatin histone methylation,5,913
+AZD6482,5.0,5,True,PI3Kbeta,PI3K/MTOR signaling,6,912
+Gemcitabine,6.0,6,True,Pyrimidine antimetabolite,DNA replication,7,912
+JQ1,7.0,7,True,"BRD2, BRD3, BRD4, BRDT",Chromatin other,8,912
+Bicalutamide,8.0,8,True,AR,Hormone-related,9,911
+BMS-536924,9.0,9,True,"IGF1R, IR",IGF1R signaling,10,899
+GSK269962A,10.0,10,True,"ROCK1, ROCK2",Cytoskeleton,11,899
+AZD7762,11.0,11,True,"CHEK1, CHEK2",Cell cycle,12,898
+Cisplatin,12.0,12,True,DNA crosslinker,DNA replication,13,898
+SN-38,13.0,13,True,TOP1,DNA replication,14,898
+Afatinib,14.0,14,True,"EGFR, ERBB2",EGFR signaling,15,897
+Olaparib,15.0,15,True,"PARP1, PARP2",Genome integrity,16,897
+Refametinib,16.0,16,True,"MEK1, MEK2",ERK MAPK signaling,17,895
+Pictilisib,17.0,17,True,PI3K (class 1),PI3K/MTOR signaling,18,895
+PLX-4720,18.0,18,True,BRAF,ERK MAPK signaling,19,895
+AZD4547,19.0,19,True,"FGFR1, FGFR2, FGFR3",RTK signaling,20,894
+Selumetinib,20.0,20,True,"MEK1, MEK2",ERK MAPK signaling,21,893
+Vismodegib,21.0,21,True,SMO,Other,22,890
+RO-3306,22.0,22,True,CDK1,Cell cycle,23,890
+Nutlin-3a (-),23.0,23,True,MDM2,p53 pathway,24,890
+ZM447439,24.0,24,True,"AURKA, AURKB",Mitosis,25,890
+Veliparib,25.0,25,True,"PARP1, PARP2",Genome integrity,26,889
+BX795,26.0,26,True,"TBK1, PDK1 (PDPK1), IKK, AURKB, AURKC","Other, kinases",27,889
+PD173074,27.0,27,True,"FGFR1, FGFR2, FGFR3",RTK signaling,28,889
+Vorinostat,28.0,28,True,"HDAC inhibitor Class I, IIa, IIb, IV",Chromatin histone acetylation,29,888
+Nilotinib,29.0,29,True,ABL,ABL signaling,30,888
+Lenalidomide,30.0,30,True,CRBN,Protein stability and degradation,31,888
+KU-55933,31.0,31,True,ATM,Genome integrity,32,888
+Methotrexate,32.0,32,True,Antimetabolite,DNA replication,33,888
+Bosutinib,33.0,33,True,"SRC, ABL, TEC","Other, kinases",34,888
+Docetaxel,34.0,34,True,Microtubule stabiliser,Mitosis,35,888
+CD532,35.0,35,True,AURKA,Mitosis,36,887
+Tanespimycin,36.0,36,True,HSP90,Protein stability and degradation,37,887
+Voxtalisib,37.0,37,True,"PI3K (class 1), DNAPK, MTOR",PI3K/MTOR signaling,38,886
+Lestaurtinib,38.0,38,True,"FLT3, JAK2, NTRK1, NTRK2, NTRK3","Other, kinases",39,886
+ETP-45835,39.0,39,True,"MNK1, MNK2","Other, kinases",40,886
+JNK Inhibitor VIII,40.0,40,True,JNK,JNK and p38 signaling,41,886
+Sphingosine Kinase 1 Inhibitor II,41.0,41,True,Sphingosine Kinase,"Other, kinases",42,886
+AKT inhibitor VIII,42.0,42,True,"AKT1, AKT2, AKT3",PI3K/MTOR signaling,43,886
+AT7867,43.0,43,True,AKT,PI3K/MTOR signaling,44,886
+Pilaralisib,44.0,44,True,PI3K,PI3K/MTOR signaling,45,886
+LIMK1 inhibitor BMS4,45.0,45,True,LIMK1,Cytoskeleton,46,886
+Tenovin-6,46.0,46,True,SIRT,Chromatin histone acetylation,47,886
+TWS119,47.0,47,True,GSK3,WNT signaling,48,886
+kb NB 142-70,48.0,48,True,PKD,"Other, kinases",49,886
+"Brivanib, BMS-540215",49.0,49,True,"VEGFR, PDGFR",RTK signaling,50,885
+SU11274,50.0,50,True,MET,RTK signaling,51,885
+BIBF-1120,51.0,51,True,"VEGFR, PDGFR, FGFR",RTK signaling,52,885
+Motesanib,52.0,52,True,"VEGFR, RET, KIT, PDGFR",RTK signaling,53,885
+GW441756,53.0,53,True,NTRK1,RTK signaling,54,885
+Navitoclax,54.0,54,True,"BCL2, BCL-XL, BCL-W",Apoptosis regulation,55,885
+Vinblastine,55.0,55,True,Microtubule destabiliser,Mitosis,56,885
+KIN001-042,,56,False,GSK3B,WNT signaling,57,884
+ACY-1215,56.0,57,True,HDAC6,Chromatin histone acetylation,58,884
+JNJ38877605,,58,False,MET,RTK signaling,59,884
+KU-60019,57.0,59,True,ATM,Genome integrity,60,883
+"eEF2K Inhibitor, A-484954",58.0,60,True,eEF2K,"Other, kinases",61,883
+VX-702,59.0,61,True,p38,JNK and p38 signaling,62,883
+Rucaparib,60.0,62,True,"PARP1, PARP2",Genome integrity,63,883
+CCT245232,61.0,63,True,HSF1,Unclassified,64,883
+CRT0160829,,64,False,CDC7,DNA replication,65,883
+CI-1033,62.0,65,True,"EGFR, ERBB2, ERBB4",RTK signaling,66,883
+EHT-1864,63.0,66,True,"RAC1, RAC2, RAC3",Cytoskeleton,67,883
+AZ20,64.0,67,True,ATR,Genome integrity,68,883
+NU7441,65.0,68,True,DNAPK,Genome integrity,69,883
+Axitinib,66.0,69,True,"PDGFR, KIT, VEGFR",RTK signaling,70,882
+CRT0105950,67.0,70,True,"JNK1, JNK2, JNK3",JNK and p38 signaling,71,882
+FS112,,71,False,KS6B1 (p70S6K),PI3K/MTOR signaling,72,882
+CCT245467,,72,False,HSF1,Unclassified,73,882
+TW 37,68.0,73,True,"BCL2, BCL-XL, MCL1",Apoptosis regulation,74,882
+Gefitinib,69.0,74,True,EGFR,EGFR signaling,75,882
+FS106,,75,False,CHEK1,Cell cycle,76,882
+Serdemetan,70.0,76,True,MDM2,p53 pathway,77,881
+Capivasertib,71.0,77,True,AKT,PI3K/MTOR signaling,78,881
+AICA Ribonucleotide,72.0,78,True,AMPK agonist,Metabolism,79,880
+IC-87114,73.0,79,True,PI3Kdelta,PI3K/MTOR signaling,80,880
+Cytarabine,74.0,80,True,Antimetabolite,Other,81,879
+IMD-0354,75.0,81,True,IKKb,"Other, kinases",82,879
+CRT0105446,,82,False,"mTOR, LCK",PI3K/MTOR signaling,83,879
+CCT007093,76.0,83,True,PPM1D,Cell cycle,84,878
+Tretinoin,77.0,84,True,Retinoic acid,Other,85,878
+CCT-018159,78.0,85,True,HSP90,Protein stability and degradation,86,878
+AZD8055,79.0,86,True,"MTORC1, MTORC2",PI3K/MTOR signaling,87,878
+AZD1208,80.0,87,True,"PIM1, PIM2, PIM3","Other, kinases",88,877
+AGI-6780,81.0,88,True,IDH2 R140Q mutant,Metabolism,89,877
+NG-25,82.0,89,True,TAK1,Unclassified,90,877
+Bleomycin (50 uM),83.0,90,True,dsDNA break induction,DNA replication,91,877
+CPI-613,84.0,91,True,"Metabo, Mitochondria",Other,92,877
+FTY-720,85.0,92,True,S1P,Other,93,877
+AZD1480,86.0,93,True,"JAK1, JAK2","Other, kinases",94,877
+Linifanib,87.0,94,True,"VEGFR1, VEGFR2, VEGFR3, CSF1R, FLT3, KIT",RTK signaling,95,876
+Fedratinib,88.0,95,True,JAK2,"Other, kinases",96,876
+Omipalisib,89.0,96,True,"PI3K (class 1), MTORC1, MTORC2",PI3K/MTOR signaling,97,876
+CP724714,90.0,97,True,ERBB2,EGFR signaling,98,876
+GW-2580,91.0,98,True,CSF1R,RTK signaling,99,876
+WZ3105,92.0,99,True,"SRC, ROCK2, NTRK2, FLT3, IRAK1, others",Other,100,876
+BAM7,93.0,100,True,Bax activator,Other,101,876
+XMD14-99,94.0,101,True,"ALK, CDK7, LTK, others","Other, kinases",102,876
+QL-XI-92,95.0,102,True,DDR1,Cytoskeleton,103,876
+Elesclomol,96.0,103,True,HSP90,Protein stability and degradation,104,876
+PF-00299804,97.0,104,True,"EGFR, ERBB2, ERBB4",RTK signaling,105,876
+C-75,98.0,105,True,FAS,Apoptosis regulation,106,876
+RU-SKI 43,99.0,106,True,Shh,Other,107,876
+Ruxolitinib,100.0,107,True,"JAK1, JAK2","Other, kinases",108,876
+TAK-715,101.0,108,True,"p38alpha, p38beta",JNK and p38 signaling,109,876
+BMS-345541,102.0,109,True,"IKK-1, IKK-2",Other,110,876
+Quizartinib,103.0,110,True,FLT3,RTK signaling,111,876
+JAK1_3715,,111,False,JAK1,"Other, kinases",112,876
+XMD15-27,,112,False,CAMK2,"Other, kinases",113,876
+JW-7-24-1,104.0,113,True,LCK,"Other, kinases",114,876
+Zibotentan,105.0,114,True,Endothelin-1 receptor (EDNRA),Other,115,875
+AZD6738,106.0,115,True,ATR,Genome integrity,116,875
+Wnt-C59,107.0,116,True,PORCN,WNT signaling,117,875
+WHI-P97,108.0,117,True,JAK3,"Other, kinases",118,875
+XMD13-2,109.0,118,True,MRCKB,Cytoskeleton,119,875
+YM201636,110.0,119,True,PIKFYVE,PI3K/MTOR signaling,120,875
+KIN001-236,,120,False,"HDAC6, HDAC10",Chromatin histone acetylation,121,875
+Idelalisib,111.0,121,True,PI3Kdelta,PI3K/MTOR signaling,122,875
+FR-180204,112.0,122,True,"ERK1, ERK2",ERK MAPK signaling,123,875
+KIN001-270,113.0,123,True,CDK9,Other,124,875
+VX-11e,114.0,124,True,ERK2,ERK MAPK signaling,125,875
+AZD1332,115.0,125,True,"NTRK1, NTRK2, NTRK3",RTK signaling,126,875
+AZD6094,116.0,126,True,MET,RTK signaling,127,875
+TPCA-1,117.0,127,True,IKK2,"Other, kinases",128,875
+TL-2-105,,128,False,not defined,Other,129,875
+TL-1-85,,129,False,"TAK1, MAP4K2","Other, kinases",130,875
+PF-4708671,118.0,130,True,S6K1,PI3K/MTOR signaling,131,875
+PD0325901,119.0,131,True,"MEK1, MEK2",ERK MAPK signaling,132,875
+Dactolisib,120.0,132,True,"PI3K (class 1), MTORC1, MTORC2",PI3K/MTOR signaling,133,875
+FGFR_0939,,133,False,FGFR4,RTK signaling,134,875
+Pelitinib,121.0,134,True,EGFR,EGFR signaling,135,875
+CP466722,122.0,135,True,ATM,Genome integrity,136,875
+"CAP-232, TT-232, TLN-232",123.0,136,True,Glycolysis,Metabolism,137,875
+OSI-930,124.0,137,True,"KIT, VEGFR2",RTK signaling,138,875
+NVP-BHG712,125.0,138,True,"EPHB4, RAF, SRC, ABL","Other, kinases",139,875
+Masitinib,126.0,139,True,"KIT, PDGFRA, PDGFRB",RTK signaling,140,875
+LDN-193189,127.0,140,True,BMP,Other,141,875
+Kobe2602,128.0,141,True,RAS effector,RTK signaling,142,875
+TTK_3146,,142,False,TTK,Mitosis,143,874
+Tivozanib,129.0,143,True,"VEGFR1, VEGFR2, VEGFR3, PDGFR, KIT",RTK signaling,144,874
+Apitolisib,130.0,144,True,"mTOR, PI3K",PI3K/MTOR signaling,145,874
+Ara-G,131.0,145,True,Anti-metabolite,Other,146,874
+AZD2014,132.0,146,True,"mTORC1, mTORC2",PI3K/MTOR signaling,147,874
+AZD3514,133.0,147,True,AR,Hormone-related,148,874
+TANK_1366,,148,False,"Tankyrase 1/2 (PARP5a, PARP5b)",Genome integrity,149,874
+Bleomycin (10 uM),134.0,149,True,dsDNA break induction,DNA replication,150,874
+PHA-793887,135.0,150,True,"CDK2, CDK7, CDK5",Cell cycle,151,874
+PIK-93,136.0,151,True,PK3CG,PI3K/MTOR signaling,152,874
+Cabozantinib,137.0,152,True,"VEGFR, MET, RET, KIT, FLT1, FLT3, FLT4, TIE2,AXL",RTK signaling,153,874
+RAF_9304,,153,False,"ARAF, BRAF, CRAF",ERK MAPK signaling,154,874
+BIX02189,138.0,154,True,"MEK5, ERK5",ERK MAPK signaling,155,874
+BX-912,139.0,155,True,PDK1 (PDPK1),Metabolism,156,874
+Dyrk1b_0191,,156,False,DYRK1B,"Other, kinases",157,874
+NPK76-II-72-1,140.0,157,True,PLK3,Cell cycle,158,874
+MCT4_1422,,158,False,MCT4,Other,159,874
+PARP_0108,,159,False,"PARP1, PARP2, PARP6",Genome integrity,160,874
+KIN001-266,141.0,160,True,CDC7,DNA replication,161,874
+KIN001-260,142.0,161,True,CDC7,DNA replication,162,874
+JAK3_7406,,162,False,JAK3,"Other, kinases",163,874
+KIN001-244,143.0,163,True,PDK1,"Other, kinases",164,874
+Y-39983,144.0,164,True,ROCK,Cytoskeleton,165,874
+A-83-01,145.0,165,True,TGFB,Other,166,874
+GSK429286A,146.0,166,True,"ROCK1, ROCK2",Cytoskeleton,167,873
+Genentech Cpd 10,,167,False,"AURKA, AURKB",Mitosis,168,873
+LCL161,147.0,168,True,"XIAP, IAP1, IAP2",Apoptosis regulation,169,873
+LGK974,148.0,169,True,PORCN,WNT signaling,170,873
+MPS-1-IN-1,,170,False,MPS1,Mitosis,171,873
+AZD4877,149.0,171,True,EG5,Mitosis,172,873
+SB52334,150.0,172,True,ALK5,RTK signaling,173,873
+Tubastatin A,151.0,173,True,"HDAC1, HDAC6, HDAC8",Chromatin histone acetylation,174,873
+Trichostatin A,152.0,174,True,HDAC,Chromatin histone acetylation,175,873
+STF-62247,153.0,175,True,Autophagy inducer,Other,176,873
+Alectinib,154.0,176,True,ALK,RTK signaling,177,873
+WYE-125132,155.0,177,True,mTOR,PI3K/MTOR signaling,178,873
+Venotoclax,156.0,178,True,BCL-2 selective,Apoptosis regulation,179,873
+SL0101,157.0,179,True,"RSK, AURKB, PIM1, PIM3","Other, kinases",180,873
+FGFR_3831,,180,False,"FGFR1, FGFR2, FGFR3, FGFR4",RTK signaling,181,873
+I-BET-762,158.0,181,True,"BRD2, BRD3, BRD4",Chromatin other,182,872
+IGFR_3801,,182,False,IGFR1,IGF1R signaling,183,872
+BPTES,159.0,183,True,GLS,Other,184,872
+AZD5438,160.0,184,True,CDK2,Cell cycle,185,872
+CI-1040,161.0,185,True,"MEK1, MEK2",ERK MAPK signaling,186,872
+CAY10566,162.0,186,True,Stearoyl-CoA desaturase,Other,187,872
+Enzastaurin,163.0,187,True,PKCB,"Other, kinases",188,872
+Selisistat,164.0,188,True,SIRT1,Chromatin histone acetylation,189,872
+GSK690693,165.0,189,True,"AKT1, AKT2, AKT3",PI3K/MTOR signaling,190,872
+Foretinib,166.0,190,True,"MET, KDR, TIE2, VEGFR3/FLT4, RON, PDGFR, FGFR1, EGFR",RTK signaling,191,872
+Flavopiridol,167.0,191,True,CDK,Cell cycle,192,872
+EphB4_9721,,192,False,EPHB4,RTK signaling,193,871
+PARP_9482,,193,False,"PARP1, PARP2, PARP5a",Genome integrity,194,871
+Temsirolimus,168.0,194,True,MTOR,PI3K/MTOR signaling,195,871
+AZD7969,,195,False,GSK3B,WNT signaling,196,871
+VNLG/124,,196,False,"HDAC,RAR",Chromatin histone acetylation,197,871
+AZD8186,169.0,197,True,"PI3Kalpha, PI3Kbeta",PI3K/MTOR signaling,198,871
+Doramapimod,170.0,198,True,"p38, JNK2",JNK and p38 signaling,199,871
+Fulvestrant,171.0,199,True,ESR,Hormone-related,200,871
+NSC-207895,172.0,200,True,MDM4,p53 pathway,201,871
+ZSTK474,173.0,201,True,PI3K (class 1),PI3K/MTOR signaling,202,871
+FY026,174.0,202,True,nan,Unclassified,203,871
+GSK1059615,175.0,203,True,PI3K,PI3K/MTOR signaling,204,871
+Ispinesib Mesylate,176.0,204,True,KSP,Mitosis,205,871
+"MetAP2 Inhibitor, A832234",,205,False,MetAP2,Other,206,871
+ZL109,,206,False,DNA damage,Unclassified,207,871
+AZD8931,177.0,207,True,"EGFR, ERBB2, ERBB3",RTK signaling,208,870
+FY012,,208,False,nan,Unclassified,209,870
+AST-1306,178.0,209,True,"EGFR, ERBB4",RTK signaling,210,870
+5-Fluorouracil,179.0,210,True,Antimetabolite (DNA & RNA),Other,211,870
+PFI-1,180.0,211,True,BRD4,Chromatin other,212,870
+MIM1,181.0,212,True,MCL1,Apoptosis regulation,213,869
+N22899-6-C1,,213,False,Peptidyl arginine deaminase (PAD),Unclassified,214,869
+N23918-95-7,,214,False,JMJ histone demethylase,Chromatin histone methylation,215,869
+CX-5461,182.0,215,True,RNA Polymerase 1,Other,216,869
+QL-XII-47,,216,False,IRAK1,"Other, kinases",217,869
+T0901317,183.0,217,True,"LXR, FXR",Other,218,869
+PI3Ka_4409,,218,False,"PI3Kalpha, PI3Kdelta",PI3K/MTOR signaling,219,869
+ZL049,,219,False,nan,Unclassified,220,869
+IOX2,184.0,220,True,EGLN1,Other,221,869
+FEN1_3940,,221,False,FEN1,Genome integrity,222,868
+Amuvatinib,185.0,222,True,"KIT, PDGFRA, FLT3",RTK signaling,223,868
+AS605240,186.0,223,True,PI3Kgamma,PI3K/MTOR signaling,224,868
+ARRY-520,187.0,224,True,KIF11,Mitosis,225,867
+Tamoxifen,188.0,225,True,ESR1,Hormone-related,226,867
+Piperlongumine,189.0,226,True,Induces reactive oxygen species,Other,227,867
+Pemetrexed,190.0,227,True,TYMS,DNA replication,228,867
+PARP_9495,,228,False,"PARP1, PARP2, PARP7",Genome integrity,229,867
+IAP_5620,,229,False,IAP,Other,230,866
+FY069,191.0,230,True,nan,Unclassified,231,866
+SNX-2112,192.0,231,True,HSP90,Protein stability and degradation,232,866
+CAY10603,193.0,232,True,"HDAC1, HDAC6",Chromatin histone acetylation,233,866
+Panobinostat,194.0,233,True,HDAC,Chromatin histone acetylation,234,866
+AZD8835,195.0,234,True,"PI3Kalpha, PI3Kdelta",PI3K/MTOR signaling,235,866
+GSK-J4,196.0,235,True,KDM6B,Chromatin histone methylation,236,865
+N24798-49-A1,,236,False,JMJ histone demethylase,Chromatin histone methylation,237,865
+IAP_7638,,237,False,IAP,Other,238,865
+QL-X-138,197.0,238,True,BTK,"Other, kinases",239,865
+AZD5582,198.0,239,True,"XIAP, cIAP",Apoptosis regulation,240,864
+rTRAIL,,240,False,TRAIL receptor agonist,Apoptosis regulation,241,864
+PI-103,199.0,241,True,"PI3Kalpha, DAPK3, CLK4, PIM3, HIPK2","Other, kinases",242,864
+Phenformin,200.0,242,True,Biguanide agent,Other,243,864
+OSI-027,201.0,243,True,"MTORC1, MTORC2",PI3K/MTOR signaling,244,863
+AT-7519,202.0,244,True,"CDK1, CDK2, CDK4, CDK6, CDK9",Cell cycle,245,863
+THZ-2-49,,245,False,CDK9,Cell cycle,246,862
+AR-42,203.0,246,True,HDAC1,Chromatin histone acetylation,247,862
+XAV939,204.0,247,True,"TNKS1, TNKS2",WNT signaling,248,862
+Alisertib,205.0,248,True,AURKA,Mitosis,249,859
+PLK_6522,,249,False,"PLK1, PLK2, PLK3",Cell cycle,250,859
+ICL1100013,,250,False,N-myristoyltransferase 1/2,Other,251,858
+I-BET-151,206.0,251,True,"BRD2, BRD3, BRD4",Chromatin other,252,857
+(5Z)-7-Oxozeaenol,207.0,252,True,TAK1,"Other, kinases",253,857
+Talazoparib,208.0,253,True,"PARP1, PARP2",Genome integrity,254,856
+CUDC-101,209.0,254,True,"HDAC1-10, EGFR, ERBB2",Other,255,856
+SB590885,210.0,255,True,BRAF,ERK MAPK signaling,256,855
+UNC1215,211.0,256,True,L3MBTL3,Chromatin other,257,855
+Temozolomide,212.0,257,True,DNA alkylating agent,DNA replication,258,854
+MCT1_6447,,258,False,MCT1,Cell cycle,259,854
+SGC0946,213.0,259,True,DOT1L,Chromatin histone methylation,260,854
+THZ-2-102-1,,260,False,CDK7,Cell cycle,261,853
+Belinostat,214.0,261,True,HDAC1,Chromatin histone acetylation,262,849
+MK-2206,215.0,262,True,"AKT1, AKT2",PI3K/MTOR signaling,263,848
+Palbociclib,216.0,263,True,"CDK4, CDK6",Cell cycle,264,848
+NSC319726,217.0,264,True,P53 Mut specific,p53 pathway,265,843
+Midostaurin,218.0,265,True,"PKC, PPK, FLT1, c-FGR, others",Other,266,843
+Vinorelbine,219.0,266,True,Microtubule destabiliser,Mitosis,267,842
+FTI-277,220.0,267,True,Farnesyl-transferase (FNTA),Other,268,842
+UNC0642,221.0,268,True,"G9A, GLP",Chromatin histone methylation,269,841
+JNK-9L,222.0,269,True,"JNK2, JNK3",JNK and p38 signaling,270,841
+Etoposide,223.0,270,True,TOP2,DNA replication,271,841
+Torin 2,224.0,271,True,mTOR,PI3K/MTOR signaling,272,840
+NSC-87877,225.0,272,True,"SHP-1 (PTPN6), SHP-2 (PTPN11)",Other,273,839
+Ponatinib,226.0,273,True,"ABL, PDGFRA, VEGFR2, FGFR1, SRC, TIE2, FLT3","Other, kinases",274,839
+DMOG,227.0,274,True,HIF-PH,Metabolism,275,839
+Trametinib,228.0,275,True,"MEK1, MEK2",ERK MAPK signaling,276,838
+HG6-64-1,229.0,276,True,BRAF,ERK MAPK signaling,277,837
+Sepantronium bromide,230.0,277,True,BIRC5,Apoptosis regulation,278,836
+Daporinad,231.0,278,True,NAMPT,Metabolism,279,836
+JQ12,,279,False,"HDAC1, HDAC2",Chromatin histone acetylation,280,836
+Embelin,232.0,280,True,XIAP,Apoptosis regulation,281,835
+Shikonin,233.0,281,True,not defined,Other,282,835
+QS11,234.0,282,True,ARFGAP1,Other,283,834
+Dacinostat,235.0,283,True,HDAC1,Chromatin histone acetylation,284,833
+LFM-A13,236.0,284,True,BTK,"Other, kinases",285,833
+GSK1904529A,237.0,285,True,"IGF1R, IR",IGF1R signaling,286,833
+Tipifarnib,238.0,286,True,Farnesyl-transferase (FNTA),Other,287,833
+BAY-61-3606,239.0,287,True,SYK,"Other, kinases",288,833
+AS601245,240.0,288,True,"JNK1, JNK2, JNK2",JNK and p38 signaling,289,832
+OSU-03012,241.0,289,True,PDK1 (PDPK1),Metabolism,290,832
+Mitomycin-C,242.0,290,True,DNA crosslinker,DNA replication,291,832
+IPA-3,243.0,291,True,PAK1,Cytoskeleton,292,831
+Epothilone B,244.0,292,True,Microtubule stabiliser,Mitosis,293,830
+FH535,245.0,293,True,"PPARgamma, PPARdelta",Other,294,830
+Bryostatin 1,246.0,294,True,PKC,Other,295,830
+GSK1070916,247.0,295,True,"AURKA, AURKC",Mitosis,296,829
+Linsitinib,248.0,296,True,IGF1R,IGF1R signaling,297,829
+PF-562271,249.0,297,True,"FAK, FAK2",Cytoskeleton,298,828
+Pazopanib,250.0,298,True,"CSF1R, KIT,  PDGFRA, PDGFRB",RTK signaling,299,828
+BMS-754807,251.0,299,True,"IGF1R, IR",IGF1R signaling,300,827
+GSK650394,252.0,300,True,"SGK2, SGK3","Other, kinases",301,826
+Cetuximab,253.0,301,True,EGFR,EGFR signaling,302,825
+Luminespib,254.0,302,True,HSP90,Protein stability and degradation,303,825
+Obatoclax Mesylate,255.0,303,True,"BCL2, BCL-XL, BCL-W, MCL1",Apoptosis regulation,304,825
+Bexarotene,256.0,304,True,Retinioic X receptor (RXR) agonist,Other,305,824
+PAC-1,257.0,305,True,"Procaspase-3, Procaspase-7",Apoptosis regulation,306,820
+Bleomycin,258.0,306,True,dsDNA break induction,DNA replication,307,818
+Dabrafenib,259.0,307,True,BRAF,ERK MAPK signaling,308,817
+Thapsigargin,260.0,308,True,SERCA,Other,309,816
+Mirin,261.0,309,True,MRE11,Genome integrity,310,810
+Wee1 Inhibitor,262.0,310,True,"WEE1, CHEK1",Cell cycle,311,807
+SB216763,263.0,311,True,"GSK3A, GSK3B",WNT signaling,312,802
+BAY-HDAC11_1,,312,False,HDAC11,Chromatin histone acetylation,313,799
+BAY-MPS1,,313,False,MPS1,Mitosis,314,799
+BAY-HDAC11_4,,314,False,HDAC11,Chromatin histone acetylation,315,798
+BAY AKT1,,315,False,"AKT1, AKT2, AKT3",Apoptosis regulation,316,798
+BAY-HDAC11_2,,316,False,HDAC11,Chromatin histone acetylation,317,798
+BAY ACCi,,317,False,ACACA,Metabolism,318,798
+PFI-3,264.0,318,True,"PB1, SMARCA4, SMARCA2",Chromatin other,319,798
+993-D2,,319,False,"MKNK1, MKNK2","Other, kinases",320,797
+965-D2,,320,False,"MKNK1, MKNK2, PIM1, PIM3","Other, kinases",321,795
+I-CBP112,265.0,321,True,"EP300, CBP",Chromatin histone acetylation,322,794
+FMK,266.0,322,True,RSK,"Other, kinases",323,757
+YK-4-279,267.0,323,True,RNA helicase A,Other,324,745
+BAY-MPS-combo 2 (paclitaxel 1 uM),,324,False,TTK and microtubules,Unclassified,325,684
+BAY-MPS-combo-1 (paclitaxel 5 uM),,325,False,TTK and microtubules,Mitosis,326,680
+Pevonedistat,268.0,326,True,NAE,Other,327,663
+QL-VIII-58,,327,False,"MTOR, ATR",Other,328,459
+XMD8-92,269.0,328,True,ERK5,ERK MAPK signaling,329,458
+ZG-10,270.0,329,True,JNK1,JNK and p38 signaling,330,457
+XMD11-85h,271.0,330,True,"LRRK2, ERK5","Other, kinases",331,457
+HG-5-113-01,272.0,331,True,AURKA,Mitosis,332,457
+HG-5-88-01,273.0,332,True,"TAK1, M4K2","Other, kinases",333,456
+QL-XII-61,,333,False,"BMX, BTK","Other, kinases",334,437
+PHA-665752,274.0,334,True,MET,RTK signaling,335,400
+Crizotinib,275.0,335,True,"MET, ALK, ROS1",RTK signaling,336,400
+Imatinib,276.0,336,True,"ABL, KIT, PDGFR","Other, kinases",337,399
+Saracatinib,277.0,337,True,"ABL, SRC","Other, kinases",338,399
+NVP-TAE684,278.0,338,True,ALK,RTK signaling,339,398
+AZ628,279.0,339,True,BRAF,ERK MAPK signaling,340,395
+Parthenolide,280.0,340,True,HDAC1,Chromatin histone acetylation,341,394
+GSK319347A,281.0,341,True,IKK,"Other, kinases",342,394
+BMS-509744,282.0,342,True,ITK,"Other, kinases",343,393
+A-770041,283.0,343,True,"LCK, FYN","Other, kinases",344,392
+A-443654,284.0,344,True,"AKT1, AKT2, AKT3",PI3K/MTOR signaling,345,392
+CGP-60474,285.0,345,True,"CDK1,CDK2,CDK5,CDK7,CDK9, PKC",Cell cycle,346,392
+CMK,286.0,346,True,RSK2,"Other, kinases",347,392
+Pyrimethamine,287.0,347,True,Dihydrofolate reductase (DHFR),Other,348,392
+CGP-082996,288.0,348,True,CDK4,Cell cycle,349,392
+Z-LLNle-CHO,289.0,349,True,gamma-secretase,Other,350,392
+MG-132,290.0,350,True,"Proteasome, CAPN1",Protein stability and degradation,351,392
+TGX221,291.0,351,True,PI3Kbeta,PI3K/MTOR signaling,352,392
+WZ-1-84,292.0,352,True,BMX,"Other, kinases",353,392
+Sunitinib,293.0,353,True,"PDGFR, KIT, VEGFR, FLT3, RET, CSF1R",RTK signaling,354,391
+S-Trityl-L-cysteine,294.0,354,True,KIF11,Mitosis,355,391
+Paclitaxel,295.0,355,True,Microtubule stabiliser,Mitosis,356,390
+GNF-2,296.0,356,True,BCR-ABL,ABL signaling,357,390
+BI-2536,297.0,357,True,"PLK1, PLK2, PLK3",Cell cycle,358,390
+Sorafenib,298.0,358,True,"PDGFR, KIT, VEGFR, RAF","Other, kinases",359,390
+Salubrinal,299.0,359,True,EIF2A,Other,360,390
+XMD8-85,300.0,360,True,"ERK5, BET",Other,361,389
+Lapatinib,301.0,361,True,"EGFR, ERBB2",EGFR signaling,362,389
+GW843682X,302.0,362,True,PLK1,Cell cycle,363,389
+WH-4-023,303.0,363,True,"SRC, LCK","Other, kinases",364,389
+Cyclopamine,304.0,364,True,SMO,Other,365,389
+Entinostat,305.0,365,True,"HDAC1, HDAC3",Chromatin histone acetylation,366,388
+Seliciclib,306.0,366,True,"CDK2, CDK7, CDK9",Cell cycle,367,388
+Tozasertib,307.0,367,True,"AURKA, AURKB, AURKC, others",Mitosis,368,387
+Bortezomib,308.0,368,True,Proteasome,Protein stability and degradation,369,387
+Erlotinib,309.0,369,True,EGFR,EGFR signaling,370,387
+Dasatinib,310.0,370,True,"ABL, SRC, Ephrins, PDGFR, KIT","Other, kinases",371,387
+JW-7-52-1,311.0,371,True,MTOR,PI3K/MTOR signaling,372,379
+Rapamycin,312.0,372,True,MTORC1,PI3K/MTOR signaling,373,354
+HG-6-71-01,,373,False,"DDR1, DDR2, SRC","Other, kinases",374,123
+torin2,313.0,374,True,"MTOR, ATM, ATR, DNAPK",PI3K/MTOR signaling,375,123

@@ -1,0 +1,150 @@
+{
+  "primary_site": {
+    "label": "primary_site",
+    "n_classes": 13,
+    "n_samples": 901,
+    "accuracy": 0.7025,
+    "f1_macro": 0.5945,
+    "chance": 0.0769,
+    "fold_above_chance_ratio": 9.13
+  },
+  "primary_histology": {
+    "label": "primary_histology",
+    "n_classes": 38,
+    "n_samples": 854,
+    "accuracy": 0.5539,
+    "f1_macro": 0.3989,
+    "chance": 0.0263,
+    "fold_above_chance_ratio": 21.05
+  },
+  "driver_mutations": [
+    {
+      "label": "TP53",
+      "n_pos": 609,
+      "n_neg": 292,
+      "accuracy": 0.7004,
+      "f1": 0.7868,
+      "majority_baseline": 0.6759
+    },
+    {
+      "label": "KRAS",
+      "n_pos": 121,
+      "n_neg": 780,
+      "accuracy": 0.8568,
+      "f1": 0.4162,
+      "majority_baseline": 0.8657
+    },
+    {
+      "label": "BRAF",
+      "n_pos": 99,
+      "n_neg": 802,
+      "accuracy": 0.9024,
+      "f1": 0.4416,
+      "majority_baseline": 0.8901
+    },
+    {
+      "label": "PIK3CA",
+      "n_pos": 99,
+      "n_neg": 802,
+      "accuracy": 0.8557,
+      "f1": 0.2065,
+      "majority_baseline": 0.8901
+    },
+    {
+      "label": "PTEN",
+      "n_pos": 107,
+      "n_neg": 794,
+      "accuracy": 0.868,
+      "f1": 0.2834,
+      "majority_baseline": 0.8812
+    },
+    {
+      "label": "EGFR",
+      "n_pos": 53,
+      "n_neg": 848,
+      "accuracy": 0.9245,
+      "f1": 0.0783,
+      "majority_baseline": 0.9412
+    },
+    {
+      "label": "APC",
+      "n_pos": 106,
+      "n_neg": 795,
+      "accuracy": 0.8801,
+      "f1": 0.3553,
+      "majority_baseline": 0.8824
+    },
+    {
+      "label": "RB1",
+      "n_pos": 102,
+      "n_neg": 799,
+      "accuracy": 0.8901,
+      "f1": 0.4356,
+      "majority_baseline": 0.8868
+    },
+    {
+      "label": "CDKN2A",
+      "n_pos": 104,
+      "n_neg": 797,
+      "accuracy": 0.8601,
+      "f1": 0.1254,
+      "majority_baseline": 0.8846
+    },
+    {
+      "label": "MYC",
+      "n_pos": 45,
+      "n_neg": 856,
+      "accuracy": 0.9423,
+      "f1": 0.2805,
+      "majority_baseline": 0.9501
+    },
+    {
+      "label": "BRCA1",
+      "n_pos": 54,
+      "n_neg": 847,
+      "accuracy": 0.9279,
+      "f1": 0.0235,
+      "majority_baseline": 0.9401
+    },
+    {
+      "label": "BRCA2",
+      "n_pos": 78,
+      "n_neg": 823,
+      "accuracy": 0.8923,
+      "f1": 0.1014,
+      "majority_baseline": 0.9134
+    },
+    {
+      "label": "NRAS",
+      "n_pos": 59,
+      "n_neg": 842,
+      "accuracy": 0.9212,
+      "f1": 0.0829,
+      "majority_baseline": 0.9345
+    },
+    {
+      "label": "STK11",
+      "n_pos": 58,
+      "n_neg": 843,
+      "accuracy": 0.9223,
+      "f1": 0.1686,
+      "majority_baseline": 0.9356
+    },
+    {
+      "label": "NF1",
+      "n_pos": 105,
+      "n_neg": 796,
+      "accuracy": 0.8579,
+      "f1": 0.1796,
+      "majority_baseline": 0.8835
+    },
+    {
+      "label": "ATM",
+      "n_pos": 82,
+      "n_neg": 819,
+      "accuracy": 0.8602,
+      "f1": 0.0512,
+      "majority_baseline": 0.909
+    }
+  ]
+}
